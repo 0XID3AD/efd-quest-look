@@ -1,0 +1,586 @@
+FrameWidgetClass EfqObjective {
+ visible 1
+ inheritalpha 0
+ clipchildren 0
+ position 0 0
+ size 1 64
+ hexactpos 0
+ vexactpos 0
+ hexactsize 0
+ vexactsize 1
+ {
+  FrameWidgetClass ObCore {
+   visible 1
+   inheritalpha 0
+   clipchildren 0
+   position 0 0
+   size 1 64
+   hexactpos 0
+   vexactpos 1
+   hexactsize 0
+   vexactsize 1
+   {
+    PanelWidgetClass ObBoxBg {
+     visible 1
+     ignorepointer 1
+     color 0.0314 0.0353 0.0314 1
+     style rover_sim_colorable
+     position 0 0.296875
+     size 0.036111 0.40625
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    FrameWidgetClass Q5 {
+     visible 1
+     ignorepointer 1
+     inheritalpha 0
+     clipchildren 0
+     position 0 0.296875
+     size 0.036111 0.40625
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+     {
+      FrameWidgetClass ObBoxEdge {
+       visible 1
+       ignorepointer 1
+       inheritalpha 0
+       clipchildren 0
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+       {
+        PanelWidgetClass Q1 {
+         visible 1
+         ignorepointer 1
+         color 0.2314 0.2353 0.2078 1
+         style rover_sim_colorable
+         userID 101
+         position 0 0
+         size 1 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 1
+        }
+        PanelWidgetClass Q2 {
+         visible 1
+         ignorepointer 1
+         color 0.2314 0.2353 0.2078 1
+         style rover_sim_colorable
+         userID 101
+         position 0 0.961538
+         size 1 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 1
+        }
+        PanelWidgetClass Q3 {
+         visible 1
+         ignorepointer 1
+         color 0.2314 0.2353 0.2078 1
+         style rover_sim_colorable
+         userID 201
+         position 0 0
+         size 1 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 1
+         vexactsize 0
+        }
+        PanelWidgetClass Q4 {
+         visible 1
+         ignorepointer 1
+         color 0.2314 0.2353 0.2078 1
+         style rover_sim_colorable
+         userID 201
+         position 0.961538 0
+         size 1 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 1
+         vexactsize 0
+        }
+       }
+      }
+     }
+    }
+    ImageWidgetClass ObKind {
+     visible 1
+     ignorepointer 1
+     color 0.5882 0.5569 0.4902 1
+     image0 "EFD_Tasks/GUI/icons/obj_mixed.paa"
+     mode blend
+     "src alpha" 1
+     "clamp mode" clamp
+     "stretch mode" stretch_w_h
+     filter 1
+     position 0.006944 0.375
+     size 0.022222 0.25
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    ItemPreviewWidgetClass ObPic {
+     visible 0
+     inheritalpha 0
+     ignorepointer 1
+     color 1 1 1 1
+     position 0.055556 0.0625
+     size 0.077778 0.875
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    TextWidgetClass ObCount {
+     visible 1
+     ignorepointer 1
+     userID 18
+     color 0.7176 0.6902 0.6157 1
+     text ""
+     font "EFD_Tasks/GUI/fonts/Bender-Bold.fnt"
+     "exact text" 1
+     "exact text size" 18
+     "text halign" right
+     "text valign" center
+     position 0.527778 0
+     size 0.277778 1
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    TextWidgetClass ObDist {
+     visible 1
+     ignorepointer 1
+     userID 15
+     color 0.5882 0.5569 0.4902 1
+     text ""
+     font "EFD_Tasks/GUI/fonts/Bender.fnt"
+     "exact text" 1
+     "exact text size" 15
+     "text halign" right
+     "text valign" center
+     position 0.819444 0
+     size 0.180556 1
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    ButtonWidgetClass ObBtnHand {
+     visible 0
+     clipchildren 0
+     color 0 0 0 0
+     style Empty
+     position 0.822222 0.21875
+     size 0.177778 0.5625
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+     {
+      PanelWidgetClass ObBtnHandBg {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       color 0.1647 0.1412 0.0824 1
+       style rover_sim_colorable
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      ImageWidgetClass Q6 {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       color 0.0824 0.0863 0.0745 1
+       image0 "EFD_QuestLook/GUI/textures/cut_tr.paa"
+       mode blend
+       "src alpha" 1
+       "clamp mode" clamp
+       "stretch mode" stretch_w_h
+       filter 1
+       position 0.9375 -0.027778
+       size 0.070312 0.25
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      ImageWidgetClass Q7 {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       color 0.0824 0.0863 0.0745 1
+       image0 "EFD_QuestLook/GUI/textures/cut_bl.paa"
+       mode blend
+       "src alpha" 1
+       "clamp mode" clamp
+       "stretch mode" stretch_w_h
+       filter 1
+       position -0.007812 0.777778
+       size 0.070312 0.25
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      FrameWidgetClass ObBtnHandEdge {
+       visible 1
+       ignorepointer 1
+       inheritalpha 0
+       clipchildren 0
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+       {
+        PanelWidgetClass Q8 {
+         visible 1
+         ignorepointer 1
+         color 0.7882 0.6588 0.3843 1
+         style rover_sim_colorable
+         userID 101
+         position 0 0
+         size 0.945312 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 1
+        }
+        PanelWidgetClass Q9 {
+         visible 1
+         ignorepointer 1
+         color 0.7882 0.6588 0.3843 1
+         style rover_sim_colorable
+         userID 101
+         position 0.054688 0.972222
+         size 0.945312 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 1
+        }
+        PanelWidgetClass Q10 {
+         visible 1
+         ignorepointer 1
+         color 0.7882 0.6588 0.3843 1
+         style rover_sim_colorable
+         userID 201
+         position 0 0
+         size 1 0.805556
+         hexactpos 0
+         vexactpos 0
+         hexactsize 1
+         vexactsize 0
+        }
+        PanelWidgetClass Q11 {
+         visible 1
+         ignorepointer 1
+         color 0.7882 0.6588 0.3843 1
+         style rover_sim_colorable
+         userID 201
+         position 0.992188 0.194444
+         size 1 0.805556
+         hexactpos 0
+         vexactpos 0
+         hexactsize 1
+         vexactsize 0
+        }
+        ImageWidgetClass Q12 {
+         visible 1
+         ignorepointer 1
+         color 0.7882 0.6588 0.3843 1
+         image0 "EFD_QuestLook/GUI/textures/cut_tr_line.paa"
+         mode blend
+         "src alpha" 1
+         "clamp mode" clamp
+         "stretch mode" stretch_w_h
+         filter 1
+         position 0.945312 0
+         size 0.054688 0.194444
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 0
+        }
+        ImageWidgetClass Q13 {
+         visible 1
+         ignorepointer 1
+         color 0.7882 0.6588 0.3843 1
+         image0 "EFD_QuestLook/GUI/textures/cut_bl_line.paa"
+         mode blend
+         "src alpha" 1
+         "clamp mode" clamp
+         "stretch mode" stretch_w_h
+         filter 1
+         position 0 0.805556
+         size 0.054688 0.194444
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 0
+        }
+       }
+      }
+      TextWidgetClass ObBtnHandLabel {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       userID 13
+       color 0.9373 0.898 0.7882 1
+       text "#STR_EFQ_handover"
+       font "EFD_Tasks/GUI/fonts/Bender-Bold.fnt"
+       "exact text" 1
+       "exact text size" 13
+       "text halign" center
+       "text valign" center
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+     }
+    }
+   }
+  }
+  MultilineTextWidgetClass ObText {
+   visible 1
+   ignorepointer 1
+   userID 18
+   color 0.8235 0.7961 0.7216 1
+   text ""
+   font "gui/fonts/sdf_MetronBook24"
+   "text spacing" 0 6
+   "exact text" 1
+   "exact text size" 18
+   wrap 1
+   "text halign" left
+   position 0.058333 20
+   size 0.541667 24
+   hexactpos 0
+   vexactpos 1
+   hexactsize 0
+   vexactsize 1
+  }
+  FrameWidgetClass ObLow {
+   visible 1
+   ignorepointer 1
+   inheritalpha 0
+   clipchildren 0
+   position 0.058333 44
+   size 0.838889 20
+   hexactpos 0
+   vexactpos 1
+   hexactsize 0
+   vexactsize 1
+   {
+    TextWidgetClass ObSub {
+     visible 1
+     ignorepointer 1
+     userID 14
+     color 0.7647 0.8275 0.6784 1
+     text ""
+     font "EFD_Tasks/GUI/fonts/Bender.fnt"
+     "exact text" 1
+     "exact text size" 14
+     "text halign" left
+     "text valign" center
+     position 0 0
+     size 1 1
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    TextWidgetClass ObSub2 {
+     visible 0
+     ignorepointer 1
+     userID 14
+     color 0.5882 0.5569 0.4902 1
+     text ""
+     font "EFD_Tasks/GUI/fonts/Bender.fnt"
+     "exact text" 1
+     "exact text size" 14
+     "text halign" left
+     "text valign" center
+     position 0 1
+     size 1 1
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    FrameWidgetClass ObTrack {
+     visible 1
+     ignorepointer 1
+     inheritalpha 0
+     clipchildren 0
+     position 0 0.35
+     size 0.331126 0.3
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+     {
+      PanelWidgetClass Q14 {
+       visible 1
+       ignorepointer 1
+       color 0.0314 0.0353 0.0314 1
+       style rover_sim_colorable
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      FrameWidgetClass Q19 {
+       visible 1
+       ignorepointer 1
+       inheritalpha 0
+       clipchildren 0
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+       {
+        PanelWidgetClass Q15 {
+         visible 1
+         ignorepointer 1
+         color 0.2314 0.2353 0.2078 1
+         style rover_sim_colorable
+         userID 101
+         position 0 0
+         size 1 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 1
+        }
+        PanelWidgetClass Q16 {
+         visible 1
+         ignorepointer 1
+         color 0.2314 0.2353 0.2078 1
+         style rover_sim_colorable
+         userID 101
+         position 0 0.833333
+         size 1 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 1
+        }
+        PanelWidgetClass Q17 {
+         visible 1
+         ignorepointer 1
+         color 0.2314 0.2353 0.2078 1
+         style rover_sim_colorable
+         userID 201
+         position 0 0
+         size 1 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 1
+         vexactsize 0
+        }
+        PanelWidgetClass Q18 {
+         visible 1
+         ignorepointer 1
+         color 0.2314 0.2353 0.2078 1
+         style rover_sim_colorable
+         userID 201
+         position 0.995 0
+         size 1 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 1
+         vexactsize 0
+        }
+       }
+      }
+      PanelWidgetClass ObFill {
+       visible 1
+       ignorepointer 1
+       color 0.7882 0.6588 0.3843 1
+       style rover_sim_colorable
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+     }
+    }
+    ImageWidgetClass ObGroup {
+     visible 0
+     ignorepointer 1
+     color 0.5882 0.5569 0.4902 1
+     image0 "EFD_Tasks/GUI/icons/group.paa"
+     mode blend
+     "src alpha" 1
+     "clamp mode" clamp
+     "stretch mode" stretch_w_h
+     filter 1
+     position 0.354305 0.1
+     size 0.02649 0.8
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    TextWidgetClass ObShare {
+     visible 0
+     ignorepointer 1
+     userID 14
+     color 0.5882 0.5569 0.4902 1
+     text "#STR_EFQ_shared"
+     font "EFD_Tasks/GUI/fonts/Bender.fnt"
+     "exact text" 1
+     "exact text size" 14
+     "text halign" left
+     "text valign" center
+     position 0.390728 0
+     size 0.331126 1
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+   }
+  }
+  PanelWidgetClass ObLine {
+   visible 1
+   ignorepointer 1
+   color 0.1098 0.1137 0.102 1
+   style rover_sim_colorable
+   userID 101
+   position 0 63
+   size 1 1
+   hexactpos 0
+   vexactpos 1
+   hexactsize 0
+   vexactsize 1
+  }
+ }
+}

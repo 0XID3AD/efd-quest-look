@@ -1,0 +1,206 @@
+FrameWidgetClass EfqItem {
+ visible 1
+ inheritalpha 0
+ clipchildren 0
+ position 0 0
+ size 238 68
+ hexactpos 0
+ vexactpos 0
+ hexactsize 1
+ vexactsize 1
+ {
+  PanelWidgetClass Q1 {
+   visible 1
+   ignorepointer 1
+   color 0.1098 0.1137 0.102 1
+   style rover_sim_colorable
+   position 0 0.117647
+   size 0.966387 0.882353
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+  }
+  FrameWidgetClass Q6 {
+   visible 1
+   ignorepointer 1
+   inheritalpha 0
+   clipchildren 0
+   position 0 0.117647
+   size 0.966387 0.882353
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+   {
+    FrameWidgetClass ItEdge {
+     visible 1
+     ignorepointer 1
+     inheritalpha 0
+     clipchildren 0
+     position 0 0
+     size 1 1
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+     {
+      PanelWidgetClass Q2 {
+       visible 1
+       ignorepointer 1
+       color 0.1686 0.1725 0.1529 1
+       style rover_sim_colorable
+       userID 101
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 1
+      }
+      PanelWidgetClass Q3 {
+       visible 1
+       ignorepointer 1
+       color 0.1686 0.1725 0.1529 1
+       style rover_sim_colorable
+       userID 101
+       position 0 0.983333
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 1
+      }
+      PanelWidgetClass Q4 {
+       visible 1
+       ignorepointer 1
+       color 0.1686 0.1725 0.1529 1
+       style rover_sim_colorable
+       userID 201
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 1
+       vexactsize 0
+      }
+      PanelWidgetClass Q5 {
+       visible 1
+       ignorepointer 1
+       color 0.1686 0.1725 0.1529 1
+       style rover_sim_colorable
+       userID 201
+       position 0.995652 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 1
+       vexactsize 0
+      }
+     }
+    }
+   }
+  }
+  ImageWidgetClass ItIcon {
+   visible 0
+   ignorepointer 1
+   color 0.6039 0.5333 0.4 1
+   image0 "EFD_Tasks/GUI/icons/item.paa"
+   mode blend
+   "src alpha" 1
+   "clamp mode" clamp
+   "stretch mode" stretch_w_h
+   filter 1
+   position 0.067227 0.352941
+   size 0.117647 0.411765
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+  }
+  ItemPreviewWidgetClass ItPic {
+   visible 1
+   inheritalpha 0
+   ignorepointer 1
+   color 1 1 1 1
+   position 0.016807 0.176471
+   size 0.218487 0.764706
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+  }
+  MultilineTextWidgetClass ItName {
+   visible 1
+   ignorepointer 1
+   userID 14
+   color 0.7176 0.6902 0.6157 1
+   text ""
+   font "gui/fonts/sdf_MetronBook24"
+   "text spacing" 0 3
+   "exact text" 1
+   "exact text size" 14
+   wrap 1
+   "text halign" left
+   "text valign" center
+   position 0.260504 0.117647
+   size 0.655462 0.588235
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+  }
+  TextWidgetClass ItCount {
+   visible 1
+   ignorepointer 1
+   userID 14
+   color 0.5882 0.5569 0.4902 1
+   text ""
+   font "EFD_Tasks/GUI/fonts/Bender-Bold.fnt"
+   "exact text" 1
+   "exact text size" 14
+   "text halign" left
+   "text valign" center
+   position 0.260504 0.705882
+   size 0.588235 0.264706
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+  }
+  ImageWidgetClass ItFir {
+   visible 0
+   ignorepointer 1
+   color 0.7882 0.6588 0.3843 1
+   image0 "EFD_Tasks/GUI/icons/fir.paa"
+   mode blend
+   "src alpha" 1
+   "clamp mode" clamp
+   "stretch mode" stretch_w_h
+   filter 1
+   position 0.87395 0.705882
+   size 0.058824 0.205882
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+  }
+  ImageWidgetClass ItWarn {
+   visible 0
+   ignorepointer 1
+   color 0.9333 0.6039 0.5333 1
+   image0 "EFD_Tasks/GUI/icons/warn.paa"
+   mode blend
+   "src alpha" 1
+   "clamp mode" clamp
+   "stretch mode" stretch_w_h
+   filter 1
+   position 0.87395 0.205882
+   size 0.058824 0.205882
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+  }
+ }
+}

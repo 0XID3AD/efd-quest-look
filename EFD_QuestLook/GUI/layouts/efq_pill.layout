@@ -1,0 +1,123 @@
+FrameWidgetClass EfqPill {
+ visible 1
+ inheritalpha 0
+ clipchildren 0
+ position 0 0
+ size 100 26
+ hexactpos 0
+ vexactpos 0
+ hexactsize 1
+ vexactsize 1
+ {
+  PanelWidgetClass PiBg {
+   visible 1
+   ignorepointer 1
+   color 0.0314 0.0353 0.0314 1
+   style rover_sim_colorable
+   position 0 0
+   size 1 0.961538
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+  }
+  FrameWidgetClass Q5 {
+   visible 1
+   ignorepointer 1
+   inheritalpha 0
+   clipchildren 0
+   position 0 0
+   size 1 0.961538
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+   {
+    FrameWidgetClass PiEdge {
+     visible 1
+     ignorepointer 1
+     inheritalpha 0
+     clipchildren 0
+     position 0 0
+     size 1 1
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+     {
+      PanelWidgetClass Q1 {
+       visible 1
+       ignorepointer 1
+       color 0.2314 0.2353 0.2078 1
+       style rover_sim_colorable
+       userID 101
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 1
+      }
+      PanelWidgetClass Q2 {
+       visible 1
+       ignorepointer 1
+       color 0.2314 0.2353 0.2078 1
+       style rover_sim_colorable
+       userID 101
+       position 0 0.96
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 1
+      }
+      PanelWidgetClass Q3 {
+       visible 1
+       ignorepointer 1
+       color 0.2314 0.2353 0.2078 1
+       style rover_sim_colorable
+       userID 201
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 1
+       vexactsize 0
+      }
+      PanelWidgetClass Q4 {
+       visible 1
+       ignorepointer 1
+       color 0.2314 0.2353 0.2078 1
+       style rover_sim_colorable
+       userID 201
+       position 0.99 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 1
+       vexactsize 0
+      }
+     }
+    }
+   }
+  }
+  TextWidgetClass PiText {
+   visible 1
+   ignorepointer 1
+   userID 13
+   color 0.7176 0.6902 0.6157 1
+   text ""
+   font "EFD_Tasks/GUI/fonts/Bender-Bold.fnt"
+   "exact text" 1
+   "exact text size" 13
+   "text halign" center
+   "text valign" center
+   position 0 0
+   size 1 0.961538
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+  }
+ }
+}

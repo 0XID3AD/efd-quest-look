@@ -1,0 +1,45 @@
+FrameWidgetClass EfqText {
+ visible 1
+ inheritalpha 0
+ clipchildren 0
+ position 0 0
+ size 1 60
+ hexactpos 0
+ vexactpos 0
+ hexactsize 0
+ vexactsize 1
+ {
+  PanelWidgetClass TxBar {
+   visible 1
+   ignorepointer 1
+   color 0.6039 0.5333 0.4 1
+   style rover_sim_colorable
+   userID 202
+   position 0 14
+   size 2 40
+   hexactpos 0
+   vexactpos 1
+   hexactsize 1
+   vexactsize 1
+  }
+  MultilineTextWidgetClass TxText {
+   visible 1
+   ignorepointer 1
+   userID 18
+   color 0.7176 0.6902 0.6157 1
+   text ""
+   font "gui/fonts/sdf_MetronBook24"
+   "text spacing" 0 6
+   "exact text" 1
+   "exact text size" 18
+   wrap 1
+   "text halign" left
+   position 0.025 14
+   size 0.972222 40
+   hexactpos 0
+   vexactpos 1
+   hexactsize 0
+   vexactsize 1
+  }
+ }
+}

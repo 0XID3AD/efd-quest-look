@@ -1,0 +1,1647 @@
+FrameWidgetClass EfqGhost {
+ visible 1
+ ignorepointer 1
+ inheritalpha 0
+ clipchildren 0
+ position 0 0
+ size 1 1
+ hexactpos 0
+ vexactpos 0
+ hexactsize 0
+ vexactsize 0
+ {
+  FrameWidgetClass GhList {
+   visible 1
+   ignorepointer 1
+   inheritalpha 0
+   clipchildren 1
+   position 0 0.139831
+   size 0.3125 0.802966
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+   {
+    PanelWidgetClass Q118 {
+     visible 1
+     ignorepointer 1
+     color 0.0824 0.0863 0.0745 1
+     style rover_sim_colorable
+     position 0 0
+     size 1 1
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    ImageWidgetClass GhListGlow {
+     visible 1
+     ignorepointer 1
+     color 0.1686 0.1725 0.1529 1
+     image0 "EFD_QuestLook/GUI/textures/glow.paa"
+     mode blend
+     "src alpha" 1
+     "clamp mode" clamp
+     "stretch mode" stretch_w_h
+     filter 1
+     position -0.5 0
+     size 0.5 1
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q1 {
+     visible 1
+     ignorepointer 1
+     color 0.051 0.0549 0.0471 1
+     style rover_sim_colorable
+     position 0 0
+     size 1 0.055409
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q2 {
+     visible 1
+     ignorepointer 1
+     color 0.1686 0.1725 0.1529 1
+     style rover_sim_colorable
+     position 0 0.026385
+     size 0.264 0.013193
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q3 {
+     visible 1
+     ignorepointer 1
+     color 0.051 0.0549 0.0471 1
+     style rover_sim_colorable
+     position 0 0.137203
+     size 1 0.003958
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q4 {
+     visible 1
+     ignorepointer 1
+     color 0.2314 0.2353 0.2078 1
+     style rover_sim_colorable
+     position 0 0.055409
+     size 0.006 0.081794
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q5 {
+     visible 1
+     ignorepointer 1
+     color 0.1686 0.1725 0.1529 1
+     style rover_sim_colorable
+     position 0.036 0.083113
+     size 0.04 0.026385
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q6 {
+     visible 1
+     ignorepointer 1
+     color 0.2314 0.2353 0.2078 1
+     style rover_sim_colorable
+     position 0.104 0.075198
+     size 0.464 0.015831
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q7 {
+     visible 1
+     ignorepointer 1
+     color 0.1686 0.1725 0.1529 1
+     style rover_sim_colorable
+     position 0.104 0.105541
+     size 0.34 0.010554
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q8 {
+     visible 1
+     ignorepointer 1
+     color 0.051 0.0549 0.0471 1
+     style rover_sim_colorable
+     position 0 0.222955
+     size 1 0.003958
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q9 {
+     visible 1
+     ignorepointer 1
+     color 0.2314 0.2353 0.2078 1
+     style rover_sim_colorable
+     position 0 0.141161
+     size 0.006 0.081794
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q10 {
+     visible 1
+     ignorepointer 1
+     color 0.1686 0.1725 0.1529 1
+     style rover_sim_colorable
+     position 0.036 0.168865
+     size 0.04 0.026385
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q11 {
+     visible 1
+     ignorepointer 1
+     color 0.2314 0.2353 0.2078 1
+     style rover_sim_colorable
+     position 0.104 0.16095
+     size 0.352 0.015831
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q12 {
+     visible 1
+     ignorepointer 1
+     color 0.1686 0.1725 0.1529 1
+     style rover_sim_colorable
+     position 0.104 0.191293
+     size 0.42 0.010554
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q13 {
+     visible 1
+     ignorepointer 1
+     color 0.051 0.0549 0.0471 1
+     style rover_sim_colorable
+     position 0 0.308707
+     size 1 0.003958
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q14 {
+     visible 1
+     ignorepointer 1
+     color 0.2314 0.2353 0.2078 1
+     style rover_sim_colorable
+     position 0 0.226913
+     size 0.006 0.081794
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q15 {
+     visible 1
+     ignorepointer 1
+     color 0.1686 0.1725 0.1529 1
+     style rover_sim_colorable
+     position 0.036 0.254617
+     size 0.04 0.026385
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q16 {
+     visible 1
+     ignorepointer 1
+     color 0.2314 0.2353 0.2078 1
+     style rover_sim_colorable
+     position 0.104 0.246702
+     size 0.528 0.015831
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q17 {
+     visible 1
+     ignorepointer 1
+     color 0.1686 0.1725 0.1529 1
+     style rover_sim_colorable
+     position 0.104 0.277045
+     size 0.256 0.010554
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q18 {
+     visible 1
+     ignorepointer 1
+     color 0.051 0.0549 0.0471 1
+     style rover_sim_colorable
+     position 0 0.394459
+     size 1 0.003958
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q19 {
+     visible 1
+     ignorepointer 1
+     color 0.2314 0.2353 0.2078 1
+     style rover_sim_colorable
+     position 0 0.312665
+     size 0.006 0.081794
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q20 {
+     visible 1
+     ignorepointer 1
+     color 0.1686 0.1725 0.1529 1
+     style rover_sim_colorable
+     position 0.036 0.340369
+     size 0.04 0.026385
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q21 {
+     visible 1
+     ignorepointer 1
+     color 0.2314 0.2353 0.2078 1
+     style rover_sim_colorable
+     position 0.104 0.332454
+     size 0.408 0.015831
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q22 {
+     visible 1
+     ignorepointer 1
+     color 0.1686 0.1725 0.1529 1
+     style rover_sim_colorable
+     position 0.104 0.362797
+     size 0.38 0.010554
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q23 {
+     visible 1
+     ignorepointer 1
+     color 0.051 0.0549 0.0471 1
+     style rover_sim_colorable
+     position 0 0.480211
+     size 1 0.003958
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q24 {
+     visible 1
+     ignorepointer 1
+     color 0.2314 0.2353 0.2078 1
+     style rover_sim_colorable
+     position 0 0.398417
+     size 0.006 0.081794
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q25 {
+     visible 1
+     ignorepointer 1
+     color 0.1686 0.1725 0.1529 1
+     style rover_sim_colorable
+     position 0.036 0.426121
+     size 0.04 0.026385
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q26 {
+     visible 1
+     ignorepointer 1
+     color 0.2314 0.2353 0.2078 1
+     style rover_sim_colorable
+     position 0.104 0.418206
+     size 0.3 0.015831
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q27 {
+     visible 1
+     ignorepointer 1
+     color 0.1686 0.1725 0.1529 1
+     style rover_sim_colorable
+     position 0.104 0.448549
+     size 0.472 0.010554
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q28 {
+     visible 1
+     ignorepointer 1
+     color 0.051 0.0549 0.0471 1
+     style rover_sim_colorable
+     position 0 0.565963
+     size 1 0.003958
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q29 {
+     visible 1
+     ignorepointer 1
+     color 0.2314 0.2353 0.2078 1
+     style rover_sim_colorable
+     position 0 0.484169
+     size 0.006 0.081794
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q30 {
+     visible 1
+     ignorepointer 1
+     color 0.1686 0.1725 0.1529 1
+     style rover_sim_colorable
+     position 0.036 0.511873
+     size 0.04 0.026385
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q31 {
+     visible 1
+     ignorepointer 1
+     color 0.2314 0.2353 0.2078 1
+     style rover_sim_colorable
+     position 0.104 0.503958
+     size 0.464 0.015831
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q32 {
+     visible 1
+     ignorepointer 1
+     color 0.1686 0.1725 0.1529 1
+     style rover_sim_colorable
+     position 0.104 0.534301
+     size 0.34 0.010554
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q33 {
+     visible 1
+     ignorepointer 1
+     color 0.051 0.0549 0.0471 1
+     style rover_sim_colorable
+     position 0 0.651715
+     size 1 0.003958
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q34 {
+     visible 1
+     ignorepointer 1
+     color 0.2314 0.2353 0.2078 1
+     style rover_sim_colorable
+     position 0 0.569921
+     size 0.006 0.081794
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q35 {
+     visible 1
+     ignorepointer 1
+     color 0.1686 0.1725 0.1529 1
+     style rover_sim_colorable
+     position 0.036 0.597625
+     size 0.04 0.026385
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q36 {
+     visible 1
+     ignorepointer 1
+     color 0.2314 0.2353 0.2078 1
+     style rover_sim_colorable
+     position 0.104 0.58971
+     size 0.352 0.015831
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q37 {
+     visible 1
+     ignorepointer 1
+     color 0.1686 0.1725 0.1529 1
+     style rover_sim_colorable
+     position 0.104 0.620053
+     size 0.42 0.010554
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q38 {
+     visible 1
+     ignorepointer 1
+     color 0.051 0.0549 0.0471 1
+     style rover_sim_colorable
+     position 0 0.737467
+     size 1 0.003958
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q39 {
+     visible 1
+     ignorepointer 1
+     color 0.2314 0.2353 0.2078 1
+     style rover_sim_colorable
+     position 0 0.655673
+     size 0.006 0.081794
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q40 {
+     visible 1
+     ignorepointer 1
+     color 0.1686 0.1725 0.1529 1
+     style rover_sim_colorable
+     position 0.036 0.683377
+     size 0.04 0.026385
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q41 {
+     visible 1
+     ignorepointer 1
+     color 0.2314 0.2353 0.2078 1
+     style rover_sim_colorable
+     position 0.104 0.675462
+     size 0.528 0.015831
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q42 {
+     visible 1
+     ignorepointer 1
+     color 0.1686 0.1725 0.1529 1
+     style rover_sim_colorable
+     position 0.104 0.705805
+     size 0.256 0.010554
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q43 {
+     visible 1
+     ignorepointer 1
+     color 0.051 0.0549 0.0471 1
+     style rover_sim_colorable
+     position 0 0.823219
+     size 1 0.003958
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q44 {
+     visible 1
+     ignorepointer 1
+     color 0.2314 0.2353 0.2078 1
+     style rover_sim_colorable
+     position 0 0.741425
+     size 0.006 0.081794
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q45 {
+     visible 1
+     ignorepointer 1
+     color 0.1686 0.1725 0.1529 1
+     style rover_sim_colorable
+     position 0.036 0.769129
+     size 0.04 0.026385
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q46 {
+     visible 1
+     ignorepointer 1
+     color 0.2314 0.2353 0.2078 1
+     style rover_sim_colorable
+     position 0.104 0.761214
+     size 0.408 0.015831
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q47 {
+     visible 1
+     ignorepointer 1
+     color 0.1686 0.1725 0.1529 1
+     style rover_sim_colorable
+     position 0.104 0.791557
+     size 0.38 0.010554
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q48 {
+     visible 1
+     ignorepointer 1
+     color 0.051 0.0549 0.0471 1
+     style rover_sim_colorable
+     position 0 0.908971
+     size 1 0.003958
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q49 {
+     visible 1
+     ignorepointer 1
+     color 0.2314 0.2353 0.2078 1
+     style rover_sim_colorable
+     position 0 0.827177
+     size 0.006 0.081794
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q50 {
+     visible 1
+     ignorepointer 1
+     color 0.1686 0.1725 0.1529 1
+     style rover_sim_colorable
+     position 0.036 0.854881
+     size 0.04 0.026385
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q51 {
+     visible 1
+     ignorepointer 1
+     color 0.2314 0.2353 0.2078 1
+     style rover_sim_colorable
+     position 0.104 0.846966
+     size 0.3 0.015831
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q52 {
+     visible 1
+     ignorepointer 1
+     color 0.1686 0.1725 0.1529 1
+     style rover_sim_colorable
+     position 0.104 0.877309
+     size 0.472 0.010554
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q53 {
+     visible 1
+     ignorepointer 1
+     color 0.051 0.0549 0.0471 1
+     style rover_sim_colorable
+     position 0 0.994723
+     size 1 0.003958
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q54 {
+     visible 1
+     ignorepointer 1
+     color 0.2314 0.2353 0.2078 1
+     style rover_sim_colorable
+     position 0 0.912929
+     size 0.006 0.081794
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q55 {
+     visible 1
+     ignorepointer 1
+     color 0.1686 0.1725 0.1529 1
+     style rover_sim_colorable
+     position 0.036 0.940633
+     size 0.04 0.026385
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q56 {
+     visible 1
+     ignorepointer 1
+     color 0.2314 0.2353 0.2078 1
+     style rover_sim_colorable
+     position 0.104 0.932718
+     size 0.464 0.015831
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q57 {
+     visible 1
+     ignorepointer 1
+     color 0.1686 0.1725 0.1529 1
+     style rover_sim_colorable
+     position 0.104 0.963061
+     size 0.34 0.010554
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+   }
+  }
+  FrameWidgetClass GhHead {
+   visible 1
+   ignorepointer 1
+   inheritalpha 0
+   clipchildren 1
+   position 0.345 0.036017
+   size 0.45 0.103814
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+   {
+    PanelWidgetClass Q119 {
+     visible 1
+     ignorepointer 1
+     color 0.1098 0.1137 0.102 1
+     style rover_sim_colorable
+     position 0 0
+     size 0.111111 0.816327
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q120 {
+     visible 1
+     ignorepointer 1
+     color 0.2314 0.2353 0.2078 1
+     style rover_sim_colorable
+     position 0.136111 0.020408
+     size 0.263889 0.091837
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q121 {
+     visible 1
+     ignorepointer 1
+     color 0.2314 0.2353 0.2078 1
+     style rover_sim_colorable
+     position 0.136111 0.244898
+     size 0.5 0.244898
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q122 {
+     visible 1
+     ignorepointer 1
+     color 0.1686 0.1725 0.1529 1
+     style rover_sim_colorable
+     position 0.136111 0.693878
+     size 0.155556 0.255102
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q123 {
+     visible 1
+     ignorepointer 1
+     color 0.1686 0.1725 0.1529 1
+     style rover_sim_colorable
+     position 0.302778 0.693878
+     size 0.119444 0.255102
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+   }
+  }
+  FrameWidgetClass GhBody {
+   visible 1
+   ignorepointer 1
+   inheritalpha 0
+   clipchildren 1
+   position 0.328125 0.158898
+   size 0.48375 0.742585
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+   {
+    PanelWidgetClass Q125 {
+     visible 1
+     ignorepointer 1
+     color 0.0824 0.0863 0.0745 1
+     style rover_sim_colorable
+     position 0 0
+     size 1 1
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    ImageWidgetClass GhBodyGlow {
+     visible 1
+     ignorepointer 1
+     color 0.1686 0.1725 0.1529 1
+     image0 "EFD_QuestLook/GUI/textures/glow.paa"
+     mode blend
+     "src alpha" 1
+     "clamp mode" clamp
+     "stretch mode" stretch_w_h
+     filter 1
+     position -0.5 0
+     size 0.5 1
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    FrameWidgetClass Q124 {
+     visible 1
+     ignorepointer 1
+     inheritalpha 0
+     clipchildren 0
+     position 0.034884 0
+     size 0.930233 1
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+     {
+      PanelWidgetClass Q58 {
+       visible 1
+       ignorepointer 1
+       color 0.2314 0.2353 0.2078 1
+       style rover_sim_colorable
+       position 0 0.03709
+       size 0.177778 0.018545
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      PanelWidgetClass Q59 {
+       visible 1
+       ignorepointer 1
+       color 0.1686 0.1725 0.1529 1
+       style rover_sim_colorable
+       userID 101
+       position 0 0.071327
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 1
+      }
+      PanelWidgetClass Q60 {
+       visible 1
+       ignorepointer 1
+       color 0.1686 0.1725 0.1529 1
+       style rover_sim_colorable
+       position 0 0.099857
+       size 0.036111 0.03709
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      PanelWidgetClass Q61 {
+       visible 1
+       ignorepointer 1
+       color 0.2314 0.2353 0.2078 1
+       style rover_sim_colorable
+       position 0.058333 0.099857
+       size 0.583333 0.017118
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      PanelWidgetClass Q62 {
+       visible 1
+       ignorepointer 1
+       color 0.1686 0.1725 0.1529 1
+       style rover_sim_colorable
+       position 0.058333 0.131241
+       size 0.25 0.011412
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      PanelWidgetClass Q63 {
+       visible 1
+       ignorepointer 1
+       color 0.1098 0.1137 0.102 1
+       style rover_sim_colorable
+       userID 101
+       position 0 0.162625
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 1
+      }
+      PanelWidgetClass Q64 {
+       visible 1
+       ignorepointer 1
+       color 0.1686 0.1725 0.1529 1
+       style rover_sim_colorable
+       position 0 0.191155
+       size 0.036111 0.03709
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      PanelWidgetClass Q65 {
+       visible 1
+       ignorepointer 1
+       color 0.2314 0.2353 0.2078 1
+       style rover_sim_colorable
+       position 0.058333 0.191155
+       size 0.494444 0.017118
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      PanelWidgetClass Q66 {
+       visible 1
+       ignorepointer 1
+       color 0.1686 0.1725 0.1529 1
+       style rover_sim_colorable
+       position 0.058333 0.222539
+       size 0.311111 0.011412
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      PanelWidgetClass Q67 {
+       visible 1
+       ignorepointer 1
+       color 0.1098 0.1137 0.102 1
+       style rover_sim_colorable
+       userID 101
+       position 0 0.253923
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 1
+      }
+      PanelWidgetClass Q68 {
+       visible 1
+       ignorepointer 1
+       color 0.1686 0.1725 0.1529 1
+       style rover_sim_colorable
+       position 0 0.282454
+       size 0.036111 0.03709
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      PanelWidgetClass Q69 {
+       visible 1
+       ignorepointer 1
+       color 0.2314 0.2353 0.2078 1
+       style rover_sim_colorable
+       position 0.058333 0.282454
+       size 0.666667 0.017118
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      PanelWidgetClass Q70 {
+       visible 1
+       ignorepointer 1
+       color 0.1686 0.1725 0.1529 1
+       style rover_sim_colorable
+       position 0.058333 0.313837
+       size 0.205556 0.011412
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      PanelWidgetClass Q71 {
+       visible 1
+       ignorepointer 1
+       color 0.1098 0.1137 0.102 1
+       style rover_sim_colorable
+       userID 101
+       position 0 0.345221
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 1
+      }
+      PanelWidgetClass Q72 {
+       visible 1
+       ignorepointer 1
+       color 0.2314 0.2353 0.2078 1
+       style rover_sim_colorable
+       position 0 0.413695
+       size 0.144444 0.018545
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      PanelWidgetClass Q73 {
+       visible 1
+       ignorepointer 1
+       color 0.1686 0.1725 0.1529 1
+       style rover_sim_colorable
+       userID 101
+       position 0 0.447932
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 1
+      }
+      PanelWidgetClass Q74 {
+       visible 1
+       ignorepointer 1
+       color 0.1098 0.1137 0.102 1
+       style rover_sim_colorable
+       position 0 0.46505
+       size 0.319444 0.108417
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      PanelWidgetClass Q75 {
+       visible 1
+       ignorepointer 1
+       color 0.1098 0.1137 0.102 1
+       style rover_sim_colorable
+       position 0.330556 0.46505
+       size 0.319444 0.108417
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      PanelWidgetClass Q76 {
+       visible 1
+       ignorepointer 1
+       color 0.1098 0.1137 0.102 1
+       style rover_sim_colorable
+       position 0.661111 0.46505
+       size 0.319444 0.108417
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      PanelWidgetClass Q77 {
+       visible 1
+       ignorepointer 1
+       color 0.1686 0.1725 0.1529 1
+       style rover_sim_colorable
+       position 0.019444 0.499287
+       size 0.038889 0.039943
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      PanelWidgetClass Q78 {
+       visible 1
+       ignorepointer 1
+       color 0.1686 0.1725 0.1529 1
+       style rover_sim_colorable
+       position 0.35 0.499287
+       size 0.038889 0.039943
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      PanelWidgetClass Q79 {
+       visible 1
+       ignorepointer 1
+       color 0.1686 0.1725 0.1529 1
+       style rover_sim_colorable
+       position 0.680556 0.499287
+       size 0.038889 0.039943
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      PanelWidgetClass Q80 {
+       visible 1
+       ignorepointer 1
+       color 0.1686 0.1725 0.1529 1
+       style rover_sim_colorable
+       position 0.091667 0.493581
+       size 0.116667 0.011412
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      PanelWidgetClass Q81 {
+       visible 1
+       ignorepointer 1
+       color 0.1686 0.1725 0.1529 1
+       style rover_sim_colorable
+       position 0.422222 0.493581
+       size 0.116667 0.011412
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      PanelWidgetClass Q82 {
+       visible 1
+       ignorepointer 1
+       color 0.1686 0.1725 0.1529 1
+       style rover_sim_colorable
+       position 0.752778 0.493581
+       size 0.116667 0.011412
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      PanelWidgetClass Q83 {
+       visible 1
+       ignorepointer 1
+       color 0.2314 0.2353 0.2078 1
+       style rover_sim_colorable
+       position 0.091667 0.522111
+       size 0.166667 0.018545
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      PanelWidgetClass Q84 {
+       visible 1
+       ignorepointer 1
+       color 0.2314 0.2353 0.2078 1
+       style rover_sim_colorable
+       position 0.422222 0.522111
+       size 0.166667 0.018545
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      PanelWidgetClass Q85 {
+       visible 1
+       ignorepointer 1
+       color 0.2314 0.2353 0.2078 1
+       style rover_sim_colorable
+       position 0.752778 0.522111
+       size 0.166667 0.018545
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      PanelWidgetClass Q86 {
+       visible 1
+       ignorepointer 1
+       color 0.2314 0.2353 0.2078 1
+       style rover_sim_colorable
+       position 0 0.621969
+       size 0.208333 0.018545
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      PanelWidgetClass Q87 {
+       visible 1
+       ignorepointer 1
+       color 0.1686 0.1725 0.1529 1
+       style rover_sim_colorable
+       userID 101
+       position 0 0.656205
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 1
+      }
+      PanelWidgetClass Q88 {
+       visible 1
+       ignorepointer 1
+       color 0.1686 0.1725 0.1529 1
+       style rover_sim_colorable
+       position 0.025 0.687589
+       size 0.927778 0.014265
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      PanelWidgetClass Q89 {
+       visible 1
+       ignorepointer 1
+       color 0.1686 0.1725 0.1529 1
+       style rover_sim_colorable
+       position 0.025 0.723252
+       size 0.85 0.014265
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      PanelWidgetClass Q90 {
+       visible 1
+       ignorepointer 1
+       color 0.1686 0.1725 0.1529 1
+       style rover_sim_colorable
+       position 0.025 0.758916
+       size 0.958333 0.014265
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      PanelWidgetClass Q91 {
+       visible 1
+       ignorepointer 1
+       color 0.1686 0.1725 0.1529 1
+       style rover_sim_colorable
+       position 0.025 0.794579
+       size 0.75 0.014265
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      PanelWidgetClass Q92 {
+       visible 1
+       ignorepointer 1
+       color 0.1686 0.1725 0.1529 1
+       style rover_sim_colorable
+       position 0.025 0.830243
+       size 0.908333 0.014265
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      PanelWidgetClass Q93 {
+       visible 1
+       ignorepointer 1
+       color 0.1686 0.1725 0.1529 1
+       style rover_sim_colorable
+       position 0.025 0.865906
+       size 0.388889 0.014265
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+     }
+    }
+   }
+  }
+  FrameWidgetClass GhItems {
+   visible 1
+   ignorepointer 1
+   inheritalpha 0
+   clipchildren 1
+   position 0.8275 0.027542
+   size 0.1725 0.483051
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+   {
+    PanelWidgetClass Q126 {
+     visible 1
+     ignorepointer 1
+     color 0.051 0.0549 0.0471 1
+     style rover_sim_colorable
+     position 0 0
+     size 1 1
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    ImageWidgetClass GhItemsGlow {
+     visible 1
+     ignorepointer 1
+     color 0.1098 0.1137 0.102 1
+     image0 "EFD_QuestLook/GUI/textures/glow.paa"
+     mode blend
+     "src alpha" 1
+     "clamp mode" clamp
+     "stretch mode" stretch_w_h
+     filter 1
+     position -0.5 0
+     size 0.5 1
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q94 {
+     visible 1
+     ignorepointer 1
+     color 0.1098 0.1137 0.102 1
+     style rover_sim_colorable
+     position 0.036232 0.015351
+     size 0.217391 0.131579
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q95 {
+     visible 1
+     ignorepointer 1
+     color 0.1686 0.1725 0.1529 1
+     style rover_sim_colorable
+     position 0.297101 0.035088
+     size 0.543478 0.024123
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q96 {
+     visible 1
+     ignorepointer 1
+     color 0.1098 0.1137 0.102 1
+     style rover_sim_colorable
+     position 0.297101 0.100877
+     size 0.376812 0.017544
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q97 {
+     visible 1
+     ignorepointer 1
+     color 0.1098 0.1137 0.102 1
+     style rover_sim_colorable
+     userID 101
+     position 0 0.164474
+     size 1 1
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 1
+    }
+    PanelWidgetClass Q98 {
+     visible 1
+     ignorepointer 1
+     color 0.1098 0.1137 0.102 1
+     style rover_sim_colorable
+     position 0.036232 0.182018
+     size 0.217391 0.131579
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q99 {
+     visible 1
+     ignorepointer 1
+     color 0.1686 0.1725 0.1529 1
+     style rover_sim_colorable
+     position 0.297101 0.201754
+     size 0.442029 0.024123
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q100 {
+     visible 1
+     ignorepointer 1
+     color 0.1098 0.1137 0.102 1
+     style rover_sim_colorable
+     position 0.297101 0.267544
+     size 0.478261 0.017544
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q101 {
+     visible 1
+     ignorepointer 1
+     color 0.1098 0.1137 0.102 1
+     style rover_sim_colorable
+     userID 101
+     position 0 0.33114
+     size 1 1
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 1
+    }
+    PanelWidgetClass Q102 {
+     visible 1
+     ignorepointer 1
+     color 0.1098 0.1137 0.102 1
+     style rover_sim_colorable
+     position 0.036232 0.348684
+     size 0.217391 0.131579
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q103 {
+     visible 1
+     ignorepointer 1
+     color 0.1686 0.1725 0.1529 1
+     style rover_sim_colorable
+     position 0.297101 0.368421
+     size 0.608696 0.024123
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q104 {
+     visible 1
+     ignorepointer 1
+     color 0.1098 0.1137 0.102 1
+     style rover_sim_colorable
+     position 0.297101 0.434211
+     size 0.326087 0.017544
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q105 {
+     visible 1
+     ignorepointer 1
+     color 0.1098 0.1137 0.102 1
+     style rover_sim_colorable
+     userID 101
+     position 0 0.497807
+     size 1 1
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 1
+    }
+    PanelWidgetClass Q106 {
+     visible 1
+     ignorepointer 1
+     color 0.1098 0.1137 0.102 1
+     style rover_sim_colorable
+     position 0.036232 0.515351
+     size 0.217391 0.131579
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q107 {
+     visible 1
+     ignorepointer 1
+     color 0.1686 0.1725 0.1529 1
+     style rover_sim_colorable
+     position 0.297101 0.535088
+     size 0.543478 0.024123
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q108 {
+     visible 1
+     ignorepointer 1
+     color 0.1098 0.1137 0.102 1
+     style rover_sim_colorable
+     position 0.297101 0.600877
+     size 0.376812 0.017544
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q109 {
+     visible 1
+     ignorepointer 1
+     color 0.1098 0.1137 0.102 1
+     style rover_sim_colorable
+     userID 101
+     position 0 0.664474
+     size 1 1
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 1
+    }
+    PanelWidgetClass Q110 {
+     visible 1
+     ignorepointer 1
+     color 0.1098 0.1137 0.102 1
+     style rover_sim_colorable
+     position 0.036232 0.682018
+     size 0.217391 0.131579
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q111 {
+     visible 1
+     ignorepointer 1
+     color 0.1686 0.1725 0.1529 1
+     style rover_sim_colorable
+     position 0.297101 0.701754
+     size 0.442029 0.024123
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q112 {
+     visible 1
+     ignorepointer 1
+     color 0.1098 0.1137 0.102 1
+     style rover_sim_colorable
+     position 0.297101 0.767544
+     size 0.478261 0.017544
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q113 {
+     visible 1
+     ignorepointer 1
+     color 0.1098 0.1137 0.102 1
+     style rover_sim_colorable
+     userID 101
+     position 0 0.83114
+     size 1 1
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 1
+    }
+    PanelWidgetClass Q114 {
+     visible 1
+     ignorepointer 1
+     color 0.1098 0.1137 0.102 1
+     style rover_sim_colorable
+     position 0.036232 0.848684
+     size 0.217391 0.131579
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q115 {
+     visible 1
+     ignorepointer 1
+     color 0.1686 0.1725 0.1529 1
+     style rover_sim_colorable
+     position 0.297101 0.868421
+     size 0.608696 0.024123
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q116 {
+     visible 1
+     ignorepointer 1
+     color 0.1098 0.1137 0.102 1
+     style rover_sim_colorable
+     position 0.297101 0.934211
+     size 0.326087 0.017544
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q117 {
+     visible 1
+     ignorepointer 1
+     color 0.1098 0.1137 0.102 1
+     style rover_sim_colorable
+     userID 101
+     position 0 0.997807
+     size 1 1
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 1
+    }
+   }
+  }
+ }
+}

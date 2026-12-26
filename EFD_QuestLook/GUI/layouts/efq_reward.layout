@@ -1,0 +1,489 @@
+ButtonWidgetClass EfqReward {
+ visible 1
+ inheritalpha 0
+ clipchildren 0
+ color 0 0 0 0
+ style Empty
+ position 0 0
+ size 238 88
+ hexactpos 0
+ vexactpos 0
+ hexactsize 1
+ vexactsize 1
+ {
+  FrameWidgetClass Rw {
+   visible 1
+   ignorepointer 1
+   inheritalpha 0
+   clipchildren 0
+   position 0 0.136364
+   size 0.966387 0.863636
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+   {
+    PanelWidgetClass RwFill {
+     visible 1
+     ignorepointer 1
+     color 0.0824 0.0863 0.0745 1
+     style rover_sim_colorable
+     position 0 0
+     size 1 1
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    ImageWidgetClass Q1 {
+     visible 1
+     ignorepointer 1
+     color 0.0824 0.0863 0.0745 1
+     image0 "EFD_QuestLook/GUI/textures/cut_tr.paa"
+     mode blend
+     "src alpha" 1
+     "clamp mode" clamp
+     "stretch mode" stretch_w_h
+     filter 1
+     position 0.96087 -0.013158
+     size 0.043478 0.131579
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    ImageWidgetClass Q2 {
+     visible 1
+     ignorepointer 1
+     color 0.0824 0.0863 0.0745 1
+     image0 "EFD_QuestLook/GUI/textures/cut_bl.paa"
+     mode blend
+     "src alpha" 1
+     "clamp mode" clamp
+     "stretch mode" stretch_w_h
+     filter 1
+     position -0.004348 0.881579
+     size 0.043478 0.131579
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    FrameWidgetClass RwEdge {
+     visible 1
+     ignorepointer 1
+     inheritalpha 0
+     clipchildren 0
+     position 0 0
+     size 1 1
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+     {
+      PanelWidgetClass Q3 {
+       visible 1
+       ignorepointer 1
+       color 0.1686 0.1725 0.1529 1
+       style rover_sim_colorable
+       userID 101
+       position 0 0
+       size 0.965217 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 1
+      }
+      PanelWidgetClass Q4 {
+       visible 1
+       ignorepointer 1
+       color 0.1686 0.1725 0.1529 1
+       style rover_sim_colorable
+       userID 101
+       position 0.034783 0.986842
+       size 0.965217 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 1
+      }
+      PanelWidgetClass Q5 {
+       visible 1
+       ignorepointer 1
+       color 0.1686 0.1725 0.1529 1
+       style rover_sim_colorable
+       userID 201
+       position 0 0
+       size 1 0.894737
+       hexactpos 0
+       vexactpos 0
+       hexactsize 1
+       vexactsize 0
+      }
+      PanelWidgetClass Q6 {
+       visible 1
+       ignorepointer 1
+       color 0.1686 0.1725 0.1529 1
+       style rover_sim_colorable
+       userID 201
+       position 0.995652 0.105263
+       size 1 0.894737
+       hexactpos 0
+       vexactpos 0
+       hexactsize 1
+       vexactsize 0
+      }
+      ImageWidgetClass Q7 {
+       visible 1
+       ignorepointer 1
+       color 0.1686 0.1725 0.1529 1
+       image0 "EFD_QuestLook/GUI/textures/cut_tr_line.paa"
+       mode blend
+       "src alpha" 1
+       "clamp mode" clamp
+       "stretch mode" stretch_w_h
+       filter 1
+       position 0.965217 0
+       size 0.034783 0.105263
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      ImageWidgetClass Q8 {
+       visible 1
+       ignorepointer 1
+       color 0.1686 0.1725 0.1529 1
+       image0 "EFD_QuestLook/GUI/textures/cut_bl_line.paa"
+       mode blend
+       "src alpha" 1
+       "clamp mode" clamp
+       "stretch mode" stretch_w_h
+       filter 1
+       position 0 0.894737
+       size 0.034783 0.105263
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+     }
+    }
+   }
+  }
+  FrameWidgetClass RewSelBox {
+   visible 0
+   ignorepointer 1
+   inheritalpha 0
+   clipchildren 0
+   position 0 0.136364
+   size 0.966387 0.863636
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+   {
+    FrameWidgetClass RewSel {
+     visible 1
+     ignorepointer 1
+     inheritalpha 0
+     clipchildren 0
+     position 0 0
+     size 1 1
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+     {
+      PanelWidgetClass Q9 {
+       visible 1
+       ignorepointer 1
+       color 0.7882 0.6588 0.3843 1
+       style rover_sim_colorable
+       userID 101
+       position 0 0
+       size 0.965217 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 1
+      }
+      PanelWidgetClass Q10 {
+       visible 1
+       ignorepointer 1
+       color 0.7882 0.6588 0.3843 1
+       style rover_sim_colorable
+       userID 101
+       position 0.034783 0.986842
+       size 0.965217 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 1
+      }
+      PanelWidgetClass Q11 {
+       visible 1
+       ignorepointer 1
+       color 0.7882 0.6588 0.3843 1
+       style rover_sim_colorable
+       userID 201
+       position 0 0
+       size 1 0.894737
+       hexactpos 0
+       vexactpos 0
+       hexactsize 1
+       vexactsize 0
+      }
+      PanelWidgetClass Q12 {
+       visible 1
+       ignorepointer 1
+       color 0.7882 0.6588 0.3843 1
+       style rover_sim_colorable
+       userID 201
+       position 0.995652 0.105263
+       size 1 0.894737
+       hexactpos 0
+       vexactpos 0
+       hexactsize 1
+       vexactsize 0
+      }
+      ImageWidgetClass Q13 {
+       visible 1
+       ignorepointer 1
+       color 0.7882 0.6588 0.3843 1
+       image0 "EFD_QuestLook/GUI/textures/cut_tr_line.paa"
+       mode blend
+       "src alpha" 1
+       "clamp mode" clamp
+       "stretch mode" stretch_w_h
+       filter 1
+       position 0.965217 0
+       size 0.034783 0.105263
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      ImageWidgetClass Q14 {
+       visible 1
+       ignorepointer 1
+       color 0.7882 0.6588 0.3843 1
+       image0 "EFD_QuestLook/GUI/textures/cut_bl_line.paa"
+       mode blend
+       "src alpha" 1
+       "clamp mode" clamp
+       "stretch mode" stretch_w_h
+       filter 1
+       position 0 0.894737
+       size 0.034783 0.105263
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+     }
+    }
+   }
+  }
+  ImageWidgetClass RewIcon {
+   visible 1
+   inheritalpha 0
+   ignorepointer 1
+   color 0.7882 0.6588 0.3843 1
+   image0 "EFD_Tasks/GUI/icons/item.paa"
+   mode blend
+   "src alpha" 1
+   "clamp mode" clamp
+   "stretch mode" stretch_w_h
+   filter 1
+   position 0.058824 0.409091
+   size 0.117647 0.318182
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+  }
+  ImageWidgetClass RewFir {
+   visible 0
+   inheritalpha 0
+   ignorepointer 1
+   color 0.7882 0.6588 0.3843 1
+   image0 "EFD_Tasks/GUI/icons/fir.paa"
+   mode blend
+   "src alpha" 1
+   "clamp mode" clamp
+   "stretch mode" stretch_w_h
+   filter 1
+   position 0.87395 0.204545
+   size 0.058824 0.159091
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+  }
+  ItemPreviewWidgetClass RewPreview {
+   visible 0
+   inheritalpha 0
+   ignorepointer 1
+   color 1 1 1 1
+   position 0.042017 0.204545
+   size 0.235294 0.727273
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+  }
+  ImageWidgetClass RewPortrait {
+   visible 0
+   inheritalpha 0
+   ignorepointer 1
+   color 0.5882 0.5569 0.4902 1
+   image0 "EFD_Tasks/GUI/icons/trader.paa"
+   mode blend
+   "src alpha" 1
+   "clamp mode" clamp
+   "stretch mode" stretch_w_h
+   filter 1
+   position 0.042017 0.318182
+   size 0.184874 0.5
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+  }
+  TextWidgetClass RewCaption {
+   visible 1
+   inheritalpha 0
+   ignorepointer 1
+   userID 12
+   color 0.5882 0.5569 0.4902 1
+   text ""
+   font "EFD_Tasks/GUI/fonts/Bender.fnt"
+   "exact text" 1
+   "exact text size" 12
+   "text halign" left
+   "text valign" center
+   position 0.277311 0.25
+   size 0.663866 0.204545
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+  }
+  TextWidgetClass RewValue {
+   visible 1
+   inheritalpha 0
+   ignorepointer 1
+   userID 18
+   color 0.9373 0.898 0.7882 1
+   text ""
+   font "EFD_Tasks/GUI/fonts/Bender-Bold.fnt"
+   "exact text" 1
+   "exact text size" 18
+   "text halign" left
+   "text valign" center
+   position 0.277311 0.477273
+   size 0.663866 0.295455
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+  }
+  MultilineTextWidgetClass RewName {
+   visible 0
+   inheritalpha 0
+   ignorepointer 1
+   userID 15
+   color 0.8235 0.7961 0.7216 1
+   text ""
+   font "EFD_Tasks/GUI/fonts/Bender-Bold.fnt"
+   "text spacing" 0 3
+   "exact text" 1
+   "exact text size" 15
+   wrap 1
+   "text halign" left
+   "text valign" center
+   position 0.302521 0.136364
+   size 0.630252 0.863636
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+  }
+  TextWidgetClass RewCount {
+   visible 0
+   inheritalpha 0
+   ignorepointer 1
+   userID 14
+   color 0.9373 0.898 0.7882 1
+   text ""
+   font "EFD_Tasks/GUI/fonts/Bender-Bold.fnt"
+   "exact text" 1
+   "exact text size" 14
+   "text halign" right
+   "text valign" center
+   position 0.033613 0.727273
+   size 0.235294 0.204545
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+  }
+  FrameWidgetClass RewLock {
+   visible 0
+   ignorepointer 1
+   inheritalpha 0
+   clipchildren 0
+   position 0.201681 0.727273
+   size 0.084034 0.227273
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+   {
+    PanelWidgetClass Q15 {
+     visible 1
+     ignorepointer 1
+     color 0.0314 0.0353 0.0314 1
+     style rover_sim_colorable
+     position 0 0
+     size 1 1
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    ImageWidgetClass Q16 {
+     visible 1
+     ignorepointer 1
+     color 0.7882 0.6588 0.3843 1
+     image0 "EFD_Tasks/GUI/icons/lock.paa"
+     mode blend
+     "src alpha" 1
+     "clamp mode" clamp
+     "stretch mode" stretch_w_h
+     filter 1
+     position 0.15 0.15
+     size 0.7 0.7
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+   }
+  }
+  PanelWidgetClass RewDim {
+   visible 0
+   inheritalpha 0
+   ignorepointer 1
+   color 0.0824 0.0863 0.0745 0.7
+   style rover_sim_colorable
+   position 0.004202 0.147727
+   size 0.957983 0.840909
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+  }
+ }
+}

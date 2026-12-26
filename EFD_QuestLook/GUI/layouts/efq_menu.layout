@@ -1,0 +1,2630 @@
+FrameWidgetClass EfqMenu {
+ visible 1
+ inheritalpha 0
+ clipchildren 0
+ position 0 0
+ size 1 1
+ hexactpos 0
+ vexactpos 0
+ hexactsize 0
+ vexactsize 0
+ {
+  PanelWidgetClass Backdrop {
+   visible 1
+   ignorepointer 1
+   color 0.051 0.0549 0.0471 1
+   style rover_sim_colorable
+   position 0 0
+   size 1 1
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+  }
+  FrameWidgetClass EfqStage {
+   visible 1
+   inheritalpha 0
+   clipchildren 0
+   position 0 0
+   size 1 1
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+   {
+    PanelWidgetClass TopBg {
+     visible 1
+     ignorepointer 1
+     color 0.0314 0.0353 0.0314 1
+     style rover_sim_colorable
+     position 0 0
+     size 1 0.077778
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    ImageWidgetClass TopTopo {
+     visible 1
+     ignorepointer 1
+     color 0.7882 0.6588 0.3843 0.2
+     image0 "EFD_QuestLook/GUI/textures/topo_l.paa"
+     mode blend
+     "src alpha" 1
+     "clamp mode" clamp
+     "stretch mode" stretch_w_h
+     filter 1
+     position 0 0
+     size 0.6 0.077778
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass TopLine {
+     visible 1
+     ignorepointer 1
+     color 0.1686 0.1725 0.1529 1
+     style rover_sim_colorable
+     userID 101
+     position 0 0.077778
+     size 1 1
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 1
+    }
+    PanelWidgetClass Q1 {
+     visible 1
+     ignorepointer 1
+     color 0.7882 0.6588 0.3843 1
+     style rover_sim_colorable
+     userID 102
+     position 0.016667 0.021296
+     size 0.007292 2
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 1
+    }
+    TextWidgetClass Eyebrow {
+     visible 1
+     ignorepointer 1
+     userID 13
+     color 0.7882 0.6588 0.3843 1
+     text "ESCAPE FROM DAYZ"
+     font "EFD_Tasks/GUI/fonts/Bender.fnt"
+     "exact text" 1
+     "exact text size" 13
+     "text halign" left
+     "text valign" center
+     position 0.029167 0.012963
+     size 0.135417 0.018519
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    TextWidgetClass MenuTitle {
+     visible 1
+     ignorepointer 1
+     userID 32
+     color 0.9373 0.898 0.7882 1
+     text "#STR_EFQ_title"
+     font "EFD_Tasks/GUI/fonts/Bender-Bold.fnt"
+     "exact text" 1
+     "exact text size" 32
+     "text halign" left
+     "text valign" center
+     position 0.016667 0.031481
+     size 0.145833 0.037037
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    TextWidgetClass RepCaption {
+     visible 1
+     ignorepointer 1
+     userID 18
+     color 0.9373 0.898 0.7882 1
+     text ""
+     font "EFD_Tasks/GUI/fonts/Bender-Bold.fnt"
+     "exact text" 1
+     "exact text size" 18
+     "text halign" left
+     "text valign" center
+     position 0.166667 0.016667
+     size 0.104167 0.022222
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    TextWidgetClass RepValue {
+     visible 1
+     ignorepointer 1
+     userID 14
+     color 0.5882 0.5569 0.4902 1
+     text ""
+     font "EFD_Tasks/GUI/fonts/Bender.fnt"
+     "exact text" 1
+     "exact text size" 14
+     "text halign" right
+     "text valign" center
+     position 0.260417 0.018519
+     size 0.130208 0.02037
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    FrameWidgetClass XpBarTrack {
+     visible 0
+     ignorepointer 1
+     inheritalpha 0
+     clipchildren 0
+     position 0.166667 0.044444
+     size 0.223958 0.005556
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+     {
+      PanelWidgetClass Q2 {
+       visible 1
+       ignorepointer 1
+       color 0.0314 0.0353 0.0314 1
+       style rover_sim_colorable
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      FrameWidgetClass Q7 {
+       visible 1
+       ignorepointer 1
+       inheritalpha 0
+       clipchildren 0
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+       {
+        PanelWidgetClass Q3 {
+         visible 1
+         ignorepointer 1
+         color 0.2314 0.2353 0.2078 1
+         style rover_sim_colorable
+         userID 101
+         position 0 0
+         size 1 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 1
+        }
+        PanelWidgetClass Q4 {
+         visible 1
+         ignorepointer 1
+         color 0.2314 0.2353 0.2078 1
+         style rover_sim_colorable
+         userID 101
+         position 0 0.833333
+         size 1 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 1
+        }
+        PanelWidgetClass Q5 {
+         visible 1
+         ignorepointer 1
+         color 0.2314 0.2353 0.2078 1
+         style rover_sim_colorable
+         userID 201
+         position 0 0
+         size 1 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 1
+         vexactsize 0
+        }
+        PanelWidgetClass Q6 {
+         visible 1
+         ignorepointer 1
+         color 0.2314 0.2353 0.2078 1
+         style rover_sim_colorable
+         userID 201
+         position 0.997674 0
+         size 1 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 1
+         vexactsize 0
+        }
+       }
+      }
+      PanelWidgetClass XpBarFill {
+       visible 1
+       ignorepointer 1
+       color 0.7882 0.6588 0.3843 1
+       style rover_sim_colorable
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+     }
+    }
+    TextWidgetClass PlayerName {
+     visible 1
+     ignorepointer 1
+     userID 14
+     color 0.5882 0.5569 0.4902 1
+     text ""
+     font "EFD_Tasks/GUI/fonts/Bender.fnt"
+     "exact text" 1
+     "exact text size" 14
+     "text halign" left
+     "text valign" center
+     position 0.166667 0.053704
+     size 0.223958 0.018519
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    TextWidgetClass DailyLabel {
+     visible 0
+     ignorepointer 1
+     userID 12
+     color 0.5882 0.5569 0.4902 1
+     text "#STR_EFQ_daily"
+     font "EFD_Tasks/GUI/fonts/Bender.fnt"
+     "exact text" 1
+     "exact text size" 12
+     "text halign" left
+     "text valign" center
+     position 0.429167 0.016667
+     size 0.088542 0.016667
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    TextWidgetClass DailyText {
+     visible 1
+     ignorepointer 1
+     userID 19
+     color 0.8235 0.7961 0.7216 1
+     text ""
+     font "EFD_Tasks/GUI/fonts/Bender-Bold.fnt"
+     "exact text" 1
+     "exact text size" 19
+     "text halign" left
+     "text valign" center
+     position 0.429167 0.035185
+     size 0.088542 0.024074
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    TextWidgetClass WeeklyLabel {
+     visible 0
+     ignorepointer 1
+     userID 12
+     color 0.5882 0.5569 0.4902 1
+     text "#STR_EFQ_weekly"
+     font "EFD_Tasks/GUI/fonts/Bender.fnt"
+     "exact text" 1
+     "exact text size" 12
+     "text halign" left
+     "text valign" center
+     position 0.520833 0.016667
+     size 0.088542 0.016667
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    TextWidgetClass WeeklyText {
+     visible 1
+     ignorepointer 1
+     userID 19
+     color 0.8235 0.7961 0.7216 1
+     text ""
+     font "EFD_Tasks/GUI/fonts/Bender-Bold.fnt"
+     "exact text" 1
+     "exact text size" 19
+     "text halign" left
+     "text valign" center
+     position 0.520833 0.035185
+     size 0.088542 0.024074
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    ImageWidgetClass KappaMark {
+     visible 0
+     ignorepointer 1
+     color 0.7882 0.6588 0.3843 1
+     image0 "EFD_Tasks/GUI/icons/kappa.paa"
+     mode blend
+     "src alpha" 1
+     "clamp mode" clamp
+     "stretch mode" stretch_w_h
+     filter 1
+     position 0.6125 0.018519
+     size 0.007292 0.012963
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    TextWidgetClass KappaIcon {
+     visible 0
+     ignorepointer 1
+     userID 12
+     color 0.5882 0.5569 0.4902 1
+     text "#STR_EFQ_collector"
+     font "EFD_Tasks/GUI/fonts/Bender.fnt"
+     "exact text" 1
+     "exact text size" 12
+     "text halign" left
+     "text valign" center
+     position 0.622917 0.016667
+     size 0.078125 0.016667
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    TextWidgetClass KappaText {
+     visible 1
+     ignorepointer 1
+     userID 19
+     color 0.8235 0.7961 0.7216 1
+     text ""
+     font "EFD_Tasks/GUI/fonts/Bender-Bold.fnt"
+     "exact text" 1
+     "exact text size" 19
+     "text halign" left
+     "text valign" center
+     position 0.6125 0.035185
+     size 0.088542 0.024074
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    TextWidgetClass DoneLabel {
+     visible 0
+     ignorepointer 1
+     userID 12
+     color 0.5882 0.5569 0.4902 1
+     text "#STR_EFQ_finished"
+     font "EFD_Tasks/GUI/fonts/Bender.fnt"
+     "exact text" 1
+     "exact text size" 12
+     "text halign" left
+     "text valign" center
+     position 0.704167 0.016667
+     size 0.088542 0.016667
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    TextWidgetClass DoneText {
+     visible 0
+     ignorepointer 1
+     userID 19
+     color 0.8235 0.7961 0.7216 1
+     text ""
+     font "EFD_Tasks/GUI/fonts/Bender-Bold.fnt"
+     "exact text" 1
+     "exact text size" 19
+     "text halign" left
+     "text valign" center
+     position 0.704167 0.035185
+     size 0.088542 0.024074
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    ButtonWidgetClass BtnBack {
+     visible 1
+     clipchildren 0
+     color 0 0 0 0
+     style Empty
+     position 0.919792 0.019444
+     size 0.063542 0.038889
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+     {
+      PanelWidgetClass BtnBackBg {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       color 0.1098 0.1137 0.102 1
+       style rover_sim_colorable
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      ImageWidgetClass Q8 {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       color 0.0314 0.0353 0.0314 1
+       image0 "EFD_QuestLook/GUI/textures/cut_tr.paa"
+       mode blend
+       "src alpha" 1
+       "clamp mode" clamp
+       "stretch mode" stretch_w_h
+       filter 1
+       position 0.934426 -0.02381
+       size 0.07377 0.214286
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      ImageWidgetClass Q9 {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       color 0.0314 0.0353 0.0314 1
+       image0 "EFD_QuestLook/GUI/textures/cut_bl.paa"
+       mode blend
+       "src alpha" 1
+       "clamp mode" clamp
+       "stretch mode" stretch_w_h
+       filter 1
+       position -0.008197 0.809524
+       size 0.07377 0.214286
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      FrameWidgetClass BtnBackEdge {
+       visible 1
+       ignorepointer 1
+       inheritalpha 0
+       clipchildren 0
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+       {
+        PanelWidgetClass Q10 {
+         visible 1
+         ignorepointer 1
+         color 0.2314 0.2353 0.2078 1
+         style rover_sim_colorable
+         userID 101
+         position 0 0
+         size 0.942623 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 1
+        }
+        PanelWidgetClass Q11 {
+         visible 1
+         ignorepointer 1
+         color 0.2314 0.2353 0.2078 1
+         style rover_sim_colorable
+         userID 101
+         position 0.057377 0.97619
+         size 0.942623 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 1
+        }
+        PanelWidgetClass Q12 {
+         visible 1
+         ignorepointer 1
+         color 0.2314 0.2353 0.2078 1
+         style rover_sim_colorable
+         userID 201
+         position 0 0
+         size 1 0.833333
+         hexactpos 0
+         vexactpos 0
+         hexactsize 1
+         vexactsize 0
+        }
+        PanelWidgetClass Q13 {
+         visible 1
+         ignorepointer 1
+         color 0.2314 0.2353 0.2078 1
+         style rover_sim_colorable
+         userID 201
+         position 0.991803 0.166667
+         size 1 0.833333
+         hexactpos 0
+         vexactpos 0
+         hexactsize 1
+         vexactsize 0
+        }
+        ImageWidgetClass Q14 {
+         visible 1
+         ignorepointer 1
+         color 0.2314 0.2353 0.2078 1
+         image0 "EFD_QuestLook/GUI/textures/cut_tr_line.paa"
+         mode blend
+         "src alpha" 1
+         "clamp mode" clamp
+         "stretch mode" stretch_w_h
+         filter 1
+         position 0.942623 0
+         size 0.057377 0.166667
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 0
+        }
+        ImageWidgetClass Q15 {
+         visible 1
+         ignorepointer 1
+         color 0.2314 0.2353 0.2078 1
+         image0 "EFD_QuestLook/GUI/textures/cut_bl_line.paa"
+         mode blend
+         "src alpha" 1
+         "clamp mode" clamp
+         "stretch mode" stretch_w_h
+         filter 1
+         position 0 0.833333
+         size 0.057377 0.166667
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 0
+        }
+       }
+      }
+      TextWidgetClass BtnBackLabel {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       userID 15
+       color 0.8235 0.7961 0.7216 1
+       text "#STR_EFQ_close"
+       font "EFD_Tasks/GUI/fonts/Bender-Bold.fnt"
+       "exact text" 1
+       "exact text size" 15
+       "text halign" center
+       "text valign" center
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+     }
+    }
+    TextWidgetClass RailTitle {
+     visible 1
+     ignorepointer 1
+     userID 14
+     color 0.7882 0.6588 0.3843 1
+     text "#STR_EFQ_traders"
+     font "EFD_Tasks/GUI/fonts/Bender-Bold.fnt"
+     "exact text" 1
+     "exact text size" 14
+     "text halign" left
+     "text valign" center
+     position 0.016667 0.094444
+     size 0.057292 0.016667
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    TextWidgetClass ActiveText {
+     visible 1
+     ignorepointer 1
+     userID 14
+     color 0.5882 0.5569 0.4902 1
+     text ""
+     font "EFD_Tasks/GUI/fonts/Bender.fnt"
+     "exact text" 1
+     "exact text size" 14
+     "text halign" right
+     "text valign" center
+     position 0.069792 0.094444
+     size 0.067708 0.016667
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q16 {
+     visible 1
+     ignorepointer 1
+     color 0.1686 0.1725 0.1529 1
+     style rover_sim_colorable
+     userID 101
+     position 0.016667 0.119444
+     size 0.120833 1
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 1
+    }
+    WrapSpacerWidgetClass TraderStrip {
+     visible 1
+     inheritalpha 0
+     clipchildren 0
+     color 0 0 0 0
+     Padding 0
+     Margin 0
+     position 0.016667 0.12037
+     size 0.120833 0.768519
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    ButtonWidgetClass BtnTracker {
+     visible 1
+     clipchildren 0
+     color 0 0 0 0
+     style Empty
+     position 0.016667 0.896296
+     size 0.120833 0.025926
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+     {
+      PanelWidgetClass TrackerBack {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       color 0.0314 0.0353 0.0314 1
+       style rover_sim_colorable
+       position 0 0.214286
+       size 0.068966 0.571429
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      FrameWidgetClass TrackerLine {
+       visible 1
+       ignorepointer 1
+       inheritalpha 0
+       clipchildren 0
+       position 0 0.214286
+       size 0.068966 0.571429
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+       {
+        FrameWidgetClass TrackerEdge {
+         visible 1
+         ignorepointer 1
+         inheritalpha 0
+         clipchildren 0
+         position 0 0
+         size 1 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 0
+         {
+          PanelWidgetClass Q17 {
+           visible 1
+           ignorepointer 1
+           color 0.2314 0.2353 0.2078 1
+           style rover_sim_colorable
+           userID 101
+           position 0 0
+           size 1 1
+           hexactpos 0
+           vexactpos 0
+           hexactsize 0
+           vexactsize 1
+          }
+          PanelWidgetClass Q18 {
+           visible 1
+           ignorepointer 1
+           color 0.2314 0.2353 0.2078 1
+           style rover_sim_colorable
+           userID 101
+           position 0 0.9375
+           size 1 1
+           hexactpos 0
+           vexactpos 0
+           hexactsize 0
+           vexactsize 1
+          }
+          PanelWidgetClass Q19 {
+           visible 1
+           ignorepointer 1
+           color 0.2314 0.2353 0.2078 1
+           style rover_sim_colorable
+           userID 201
+           position 0 0
+           size 1 1
+           hexactpos 0
+           vexactpos 0
+           hexactsize 1
+           vexactsize 0
+          }
+          PanelWidgetClass Q20 {
+           visible 1
+           ignorepointer 1
+           color 0.2314 0.2353 0.2078 1
+           style rover_sim_colorable
+           userID 201
+           position 0.9375 0
+           size 1 1
+           hexactpos 0
+           vexactpos 0
+           hexactsize 1
+           vexactsize 0
+          }
+         }
+        }
+       }
+      }
+      PanelWidgetClass TrackerOn {
+       visible 0
+       inheritalpha 0
+       ignorepointer 1
+       color 0.7882 0.6588 0.3843 1
+       style rover_sim_colorable
+       position 0.017241 0.357143
+       size 0.034483 0.285714
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      TextWidgetClass BtnTrackerLabel {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       userID 14
+       color 0.5882 0.5569 0.4902 1
+       text "#STR_EFQ_tracker"
+       font "EFD_Tasks/GUI/fonts/Bender.fnt"
+       "exact text" 1
+       "exact text size" 14
+       "text halign" left
+       "text valign" center
+       position 0.112069 0
+       size 0.887931 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+     }
+    }
+    ButtonWidgetClass BtnSimpleView {
+     visible 1
+     clipchildren 0
+     color 0 0 0 0
+     style Empty
+     position 0.016667 0.931481
+     size 0.120833 0.038889
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+     {
+      PanelWidgetClass BtnSimpleViewBg {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       color 0.1098 0.1137 0.102 1
+       style rover_sim_colorable
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      ImageWidgetClass Q21 {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       color 0.051 0.0549 0.0471 1
+       image0 "EFD_QuestLook/GUI/textures/cut_tr.paa"
+       mode blend
+       "src alpha" 1
+       "clamp mode" clamp
+       "stretch mode" stretch_w_h
+       filter 1
+       position 0.965517 -0.02381
+       size 0.038793 0.214286
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      ImageWidgetClass Q22 {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       color 0.051 0.0549 0.0471 1
+       image0 "EFD_QuestLook/GUI/textures/cut_bl.paa"
+       mode blend
+       "src alpha" 1
+       "clamp mode" clamp
+       "stretch mode" stretch_w_h
+       filter 1
+       position -0.00431 0.809524
+       size 0.038793 0.214286
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      FrameWidgetClass BtnSimpleViewEdge {
+       visible 1
+       ignorepointer 1
+       inheritalpha 0
+       clipchildren 0
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+       {
+        PanelWidgetClass Q23 {
+         visible 1
+         ignorepointer 1
+         color 0.2314 0.2353 0.2078 1
+         style rover_sim_colorable
+         userID 101
+         position 0 0
+         size 0.969828 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 1
+        }
+        PanelWidgetClass Q24 {
+         visible 1
+         ignorepointer 1
+         color 0.2314 0.2353 0.2078 1
+         style rover_sim_colorable
+         userID 101
+         position 0.030172 0.97619
+         size 0.969828 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 1
+        }
+        PanelWidgetClass Q25 {
+         visible 1
+         ignorepointer 1
+         color 0.2314 0.2353 0.2078 1
+         style rover_sim_colorable
+         userID 201
+         position 0 0
+         size 1 0.833333
+         hexactpos 0
+         vexactpos 0
+         hexactsize 1
+         vexactsize 0
+        }
+        PanelWidgetClass Q26 {
+         visible 1
+         ignorepointer 1
+         color 0.2314 0.2353 0.2078 1
+         style rover_sim_colorable
+         userID 201
+         position 0.99569 0.166667
+         size 1 0.833333
+         hexactpos 0
+         vexactpos 0
+         hexactsize 1
+         vexactsize 0
+        }
+        ImageWidgetClass Q27 {
+         visible 1
+         ignorepointer 1
+         color 0.2314 0.2353 0.2078 1
+         image0 "EFD_QuestLook/GUI/textures/cut_tr_line.paa"
+         mode blend
+         "src alpha" 1
+         "clamp mode" clamp
+         "stretch mode" stretch_w_h
+         filter 1
+         position 0.969828 0
+         size 0.030172 0.166667
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 0
+        }
+        ImageWidgetClass Q28 {
+         visible 1
+         ignorepointer 1
+         color 0.2314 0.2353 0.2078 1
+         image0 "EFD_QuestLook/GUI/textures/cut_bl_line.paa"
+         mode blend
+         "src alpha" 1
+         "clamp mode" clamp
+         "stretch mode" stretch_w_h
+         filter 1
+         position 0 0.833333
+         size 0.030172 0.166667
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 0
+        }
+       }
+      }
+      TextWidgetClass BtnSimpleViewLabel {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       userID 14
+       color 0.8235 0.7961 0.7216 1
+       text "#STR_EFQ_classic"
+       font "EFD_Tasks/GUI/fonts/Bender-Bold.fnt"
+       "exact text" 1
+       "exact text size" 14
+       "text halign" center
+       "text valign" center
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+     }
+    }
+    FrameWidgetClass PanelHost {
+     visible 1
+     inheritalpha 0
+     clipchildren 0
+     position 0.15 0.096296
+     size 0.833333 0.874074
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass SearchBack {
+     visible 1
+     ignorepointer 1
+     color 0.0314 0.0353 0.0314 1
+     style rover_sim_colorable
+     position 0.15 0.096296
+     size 0.1625 0.042593
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    ButtonWidgetClass SearchBox {
+     visible 1
+     clipchildren 0
+     color 0 0 0 0
+     style Empty
+     position 0.15 0.096296
+     size 0.1625 0.042593
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    FrameWidgetClass Q33 {
+     visible 1
+     ignorepointer 1
+     inheritalpha 0
+     clipchildren 0
+     position 0.15 0.096296
+     size 0.1625 0.042593
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+     {
+      FrameWidgetClass SearchEdge {
+       visible 1
+       ignorepointer 1
+       inheritalpha 0
+       clipchildren 0
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+       {
+        PanelWidgetClass Q29 {
+         visible 1
+         ignorepointer 1
+         color 0.2314 0.2353 0.2078 1
+         style rover_sim_colorable
+         userID 101
+         position 0 0
+         size 1 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 1
+        }
+        PanelWidgetClass Q30 {
+         visible 1
+         ignorepointer 1
+         color 0.2314 0.2353 0.2078 1
+         style rover_sim_colorable
+         userID 101
+         position 0 0.978261
+         size 1 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 1
+        }
+        PanelWidgetClass Q31 {
+         visible 1
+         ignorepointer 1
+         color 0.2314 0.2353 0.2078 1
+         style rover_sim_colorable
+         userID 201
+         position 0 0
+         size 1 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 1
+         vexactsize 0
+        }
+        PanelWidgetClass Q32 {
+         visible 1
+         ignorepointer 1
+         color 0.2314 0.2353 0.2078 1
+         style rover_sim_colorable
+         userID 201
+         position 0.996795 0
+         size 1 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 1
+         vexactsize 0
+        }
+       }
+      }
+     }
+    }
+    ImageWidgetClass Q34 {
+     visible 1
+     ignorepointer 1
+     color 0.5882 0.5569 0.4902 1
+     image0 "EFD_Tasks/GUI/icons/search.paa"
+     mode blend
+     "src alpha" 1
+     "clamp mode" clamp
+     "stretch mode" stretch_w_h
+     filter 1
+     position 0.15625 0.108333
+     size 0.010417 0.018519
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    TextWidgetClass SearchHint {
+     visible 1
+     ignorepointer 1
+     userID 17
+     color 0.5882 0.5569 0.4902 1
+     text "#STR_EFQ_search"
+     font "gui/fonts/sdf_MetronBook24"
+     "exact text" 1
+     "exact text size" 17
+     "text halign" left
+     "text valign" center
+     position 0.171875 0.096296
+     size 0.140625 0.042593
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    EditBoxWidgetClass SearchEdit {
+     visible 1
+     style ServerBrowser
+     font "EFD_Tasks/GUI/fonts/Bender.fnt"
+     position 0.171875 0.108333
+     size 0.136458 0.018519
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    PanelWidgetClass Q35 {
+     visible 1
+     ignorepointer 1
+     color 0.1686 0.1725 0.1529 1
+     style rover_sim_colorable
+     userID 101
+     position 0.15 0.176852
+     size 0.260417 1
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 1
+    }
+    ButtonWidgetClass BtnTabAll {
+     visible 1
+     clipchildren 0
+     color 0 0 0 0
+     style Empty
+     position 0.15 0.144444
+     size 0.065104 0.033333
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+     {
+      TextWidgetClass BtnTabAllLabel {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       userID 13
+       color 0.5882 0.5569 0.4902 1
+       text "#STR_EFQ_t_all"
+       font "EFD_Tasks/GUI/fonts/Bender-Bold.fnt"
+       "exact text" 1
+       "exact text size" 13
+       "text halign" left
+       "text valign" center
+       position 0.24 0
+       size 0.4 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      TextWidgetClass BtnTabAllCount {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       userID 12
+       color 0.4353 0.4157 0.3686 1
+       text ""
+       font "EFD_Tasks/GUI/fonts/Bender.fnt"
+       "exact text" 1
+       "exact text size" 12
+       "text halign" left
+       "text valign" center
+       position 0.656 0
+       size 0.336 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      PanelWidgetClass BtnTabAllLine {
+       visible 0
+       inheritalpha 0
+       ignorepointer 1
+       color 0.7882 0.6588 0.3843 1
+       style rover_sim_colorable
+       userID 102
+       position 0 0.944444
+       size 1 2
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 1
+      }
+     }
+    }
+    ButtonWidgetClass BtnTabStory {
+     visible 1
+     clipchildren 0
+     color 0 0 0 0
+     style Empty
+     position 0.215104 0.144444
+     size 0.065104 0.033333
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+     {
+      ImageWidgetClass BtnTabStoryIcon {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       color 0.5882 0.5569 0.4902 1
+       image0 "EFD_Tasks/GUI/icons/type_story.paa"
+       mode blend
+       "src alpha" 1
+       "clamp mode" clamp
+       "stretch mode" stretch_w_h
+       filter 1
+       position 0.064 0.277778
+       size 0.128 0.444444
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      TextWidgetClass BtnTabStoryLabel {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       userID 13
+       color 0.5882 0.5569 0.4902 1
+       text "#STR_EFTK_tab_story"
+       font "EFD_Tasks/GUI/fonts/Bender-Bold.fnt"
+       "exact text" 1
+       "exact text size" 13
+       "text halign" left
+       "text valign" center
+       position 0.24 0
+       size 0.4 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      TextWidgetClass BtnTabStoryCount {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       userID 12
+       color 0.4353 0.4157 0.3686 1
+       text ""
+       font "EFD_Tasks/GUI/fonts/Bender.fnt"
+       "exact text" 1
+       "exact text size" 12
+       "text halign" left
+       "text valign" center
+       position 0.656 0
+       size 0.336 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      PanelWidgetClass BtnTabStoryLine {
+       visible 0
+       inheritalpha 0
+       ignorepointer 1
+       color 0.7882 0.6588 0.3843 1
+       style rover_sim_colorable
+       userID 102
+       position 0 0.944444
+       size 1 2
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 1
+      }
+     }
+    }
+    ButtonWidgetClass BtnTabSide {
+     visible 1
+     clipchildren 0
+     color 0 0 0 0
+     style Empty
+     position 0.280208 0.144444
+     size 0.065104 0.033333
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+     {
+      ImageWidgetClass BtnTabSideIcon {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       color 0.5882 0.5569 0.4902 1
+       image0 "EFD_Tasks/GUI/icons/type_side.paa"
+       mode blend
+       "src alpha" 1
+       "clamp mode" clamp
+       "stretch mode" stretch_w_h
+       filter 1
+       position 0.064 0.277778
+       size 0.128 0.444444
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      TextWidgetClass BtnTabSideLabel {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       userID 13
+       color 0.5882 0.5569 0.4902 1
+       text "#STR_EFTK_tab_side"
+       font "EFD_Tasks/GUI/fonts/Bender-Bold.fnt"
+       "exact text" 1
+       "exact text size" 13
+       "text halign" left
+       "text valign" center
+       position 0.24 0
+       size 0.4 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      TextWidgetClass BtnTabSideCount {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       userID 12
+       color 0.4353 0.4157 0.3686 1
+       text ""
+       font "EFD_Tasks/GUI/fonts/Bender.fnt"
+       "exact text" 1
+       "exact text size" 12
+       "text halign" left
+       "text valign" center
+       position 0.656 0
+       size 0.336 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      PanelWidgetClass BtnTabSideLine {
+       visible 0
+       inheritalpha 0
+       ignorepointer 1
+       color 0.7882 0.6588 0.3843 1
+       style rover_sim_colorable
+       userID 102
+       position 0 0.944444
+       size 1 2
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 1
+      }
+     }
+    }
+    ButtonWidgetClass BtnTabOps {
+     visible 1
+     clipchildren 0
+     color 0 0 0 0
+     style Empty
+     position 0.345313 0.144444
+     size 0.065104 0.033333
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+     {
+      ImageWidgetClass BtnTabOpsIcon {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       color 0.5882 0.5569 0.4902 1
+       image0 "EFD_Tasks/GUI/icons/type_ops.paa"
+       mode blend
+       "src alpha" 1
+       "clamp mode" clamp
+       "stretch mode" stretch_w_h
+       filter 1
+       position 0.064 0.277778
+       size 0.128 0.444444
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      TextWidgetClass BtnTabOpsLabel {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       userID 13
+       color 0.5882 0.5569 0.4902 1
+       text "#STR_EFTK_tab_operational"
+       font "EFD_Tasks/GUI/fonts/Bender-Bold.fnt"
+       "exact text" 1
+       "exact text size" 13
+       "text halign" left
+       "text valign" center
+       position 0.24 0
+       size 0.4 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      TextWidgetClass BtnTabOpsCount {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       userID 12
+       color 0.4353 0.4157 0.3686 1
+       text ""
+       font "EFD_Tasks/GUI/fonts/Bender.fnt"
+       "exact text" 1
+       "exact text size" 12
+       "text halign" left
+       "text valign" center
+       position 0.656 0
+       size 0.336 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      PanelWidgetClass BtnTabOpsLine {
+       visible 0
+       inheritalpha 0
+       ignorepointer 1
+       color 0.7882 0.6588 0.3843 1
+       style rover_sim_colorable
+       userID 102
+       position 0 0.944444
+       size 1 2
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 1
+      }
+     }
+    }
+    ButtonWidgetClass ChipK0 {
+     visible 1
+     clipchildren 0
+     color 0 0 0 0
+     style Empty
+     position 0.15 0.186111
+     size 0.047917 0.028704
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+     {
+      PanelWidgetClass ChipK0Bg {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       color 0.0824 0.0863 0.0745 1
+       style rover_sim_colorable
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      FrameWidgetClass ChipK0Edge {
+       visible 1
+       ignorepointer 1
+       inheritalpha 0
+       clipchildren 0
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+       {
+        PanelWidgetClass Q36 {
+         visible 1
+         ignorepointer 1
+         color 0.1686 0.1725 0.1529 1
+         style rover_sim_colorable
+         userID 101
+         position 0 0
+         size 1 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 1
+        }
+        PanelWidgetClass Q37 {
+         visible 1
+         ignorepointer 1
+         color 0.1686 0.1725 0.1529 1
+         style rover_sim_colorable
+         userID 101
+         position 0 0.967742
+         size 1 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 1
+        }
+        PanelWidgetClass Q38 {
+         visible 1
+         ignorepointer 1
+         color 0.1686 0.1725 0.1529 1
+         style rover_sim_colorable
+         userID 201
+         position 0 0
+         size 1 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 1
+         vexactsize 0
+        }
+        PanelWidgetClass Q39 {
+         visible 1
+         ignorepointer 1
+         color 0.1686 0.1725 0.1529 1
+         style rover_sim_colorable
+         userID 201
+         position 0.98913 0
+         size 1 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 1
+         vexactsize 0
+        }
+       }
+      }
+      TextWidgetClass ChipK0Label {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       userID 13
+       color 0.5882 0.5569 0.4902 1
+       text "#STR_EFQ_k_any"
+       font "EFD_Tasks/GUI/fonts/Bender-Bold.fnt"
+       "exact text" 1
+       "exact text size" 13
+       "text halign" center
+       "text valign" center
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+     }
+    }
+    ButtonWidgetClass ChipK1 {
+     visible 1
+     clipchildren 0
+     color 0 0 0 0
+     style Empty
+     position 0.203125 0.186111
+     size 0.047917 0.028704
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+     {
+      PanelWidgetClass ChipK1Bg {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       color 0.0824 0.0863 0.0745 1
+       style rover_sim_colorable
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      FrameWidgetClass ChipK1Edge {
+       visible 1
+       ignorepointer 1
+       inheritalpha 0
+       clipchildren 0
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+       {
+        PanelWidgetClass Q40 {
+         visible 1
+         ignorepointer 1
+         color 0.1686 0.1725 0.1529 1
+         style rover_sim_colorable
+         userID 101
+         position 0 0
+         size 1 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 1
+        }
+        PanelWidgetClass Q41 {
+         visible 1
+         ignorepointer 1
+         color 0.1686 0.1725 0.1529 1
+         style rover_sim_colorable
+         userID 101
+         position 0 0.967742
+         size 1 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 1
+        }
+        PanelWidgetClass Q42 {
+         visible 1
+         ignorepointer 1
+         color 0.1686 0.1725 0.1529 1
+         style rover_sim_colorable
+         userID 201
+         position 0 0
+         size 1 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 1
+         vexactsize 0
+        }
+        PanelWidgetClass Q43 {
+         visible 1
+         ignorepointer 1
+         color 0.1686 0.1725 0.1529 1
+         style rover_sim_colorable
+         userID 201
+         position 0.98913 0
+         size 1 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 1
+         vexactsize 0
+        }
+       }
+      }
+      TextWidgetClass ChipK1Label {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       userID 13
+       color 0.5882 0.5569 0.4902 1
+       text "#STR_EFQ_k_kill"
+       font "EFD_Tasks/GUI/fonts/Bender-Bold.fnt"
+       "exact text" 1
+       "exact text size" 13
+       "text halign" center
+       "text valign" center
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+     }
+    }
+    ButtonWidgetClass ChipK2 {
+     visible 1
+     clipchildren 0
+     color 0 0 0 0
+     style Empty
+     position 0.25625 0.186111
+     size 0.047917 0.028704
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+     {
+      PanelWidgetClass ChipK2Bg {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       color 0.0824 0.0863 0.0745 1
+       style rover_sim_colorable
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      FrameWidgetClass ChipK2Edge {
+       visible 1
+       ignorepointer 1
+       inheritalpha 0
+       clipchildren 0
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+       {
+        PanelWidgetClass Q44 {
+         visible 1
+         ignorepointer 1
+         color 0.1686 0.1725 0.1529 1
+         style rover_sim_colorable
+         userID 101
+         position 0 0
+         size 1 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 1
+        }
+        PanelWidgetClass Q45 {
+         visible 1
+         ignorepointer 1
+         color 0.1686 0.1725 0.1529 1
+         style rover_sim_colorable
+         userID 101
+         position 0 0.967742
+         size 1 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 1
+        }
+        PanelWidgetClass Q46 {
+         visible 1
+         ignorepointer 1
+         color 0.1686 0.1725 0.1529 1
+         style rover_sim_colorable
+         userID 201
+         position 0 0
+         size 1 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 1
+         vexactsize 0
+        }
+        PanelWidgetClass Q47 {
+         visible 1
+         ignorepointer 1
+         color 0.1686 0.1725 0.1529 1
+         style rover_sim_colorable
+         userID 201
+         position 0.98913 0
+         size 1 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 1
+         vexactsize 0
+        }
+       }
+      }
+      TextWidgetClass ChipK2Label {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       userID 13
+       color 0.5882 0.5569 0.4902 1
+       text "#STR_EFQ_k_visit"
+       font "EFD_Tasks/GUI/fonts/Bender-Bold.fnt"
+       "exact text" 1
+       "exact text size" 13
+       "text halign" center
+       "text valign" center
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+     }
+    }
+    ButtonWidgetClass ChipK3 {
+     visible 1
+     clipchildren 0
+     color 0 0 0 0
+     style Empty
+     position 0.309375 0.186111
+     size 0.047917 0.028704
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+     {
+      PanelWidgetClass ChipK3Bg {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       color 0.0824 0.0863 0.0745 1
+       style rover_sim_colorable
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      FrameWidgetClass ChipK3Edge {
+       visible 1
+       ignorepointer 1
+       inheritalpha 0
+       clipchildren 0
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+       {
+        PanelWidgetClass Q48 {
+         visible 1
+         ignorepointer 1
+         color 0.1686 0.1725 0.1529 1
+         style rover_sim_colorable
+         userID 101
+         position 0 0
+         size 1 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 1
+        }
+        PanelWidgetClass Q49 {
+         visible 1
+         ignorepointer 1
+         color 0.1686 0.1725 0.1529 1
+         style rover_sim_colorable
+         userID 101
+         position 0 0.967742
+         size 1 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 1
+        }
+        PanelWidgetClass Q50 {
+         visible 1
+         ignorepointer 1
+         color 0.1686 0.1725 0.1529 1
+         style rover_sim_colorable
+         userID 201
+         position 0 0
+         size 1 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 1
+         vexactsize 0
+        }
+        PanelWidgetClass Q51 {
+         visible 1
+         ignorepointer 1
+         color 0.1686 0.1725 0.1529 1
+         style rover_sim_colorable
+         userID 201
+         position 0.98913 0
+         size 1 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 1
+         vexactsize 0
+        }
+       }
+      }
+      TextWidgetClass ChipK3Label {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       userID 13
+       color 0.5882 0.5569 0.4902 1
+       text "#STR_EFQ_k_hand"
+       font "EFD_Tasks/GUI/fonts/Bender-Bold.fnt"
+       "exact text" 1
+       "exact text size" 13
+       "text halign" center
+       "text valign" center
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+     }
+    }
+    ButtonWidgetClass ChipK4 {
+     visible 1
+     clipchildren 0
+     color 0 0 0 0
+     style Empty
+     position 0.3625 0.186111
+     size 0.047917 0.028704
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+     {
+      PanelWidgetClass ChipK4Bg {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       color 0.0824 0.0863 0.0745 1
+       style rover_sim_colorable
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      FrameWidgetClass ChipK4Edge {
+       visible 1
+       ignorepointer 1
+       inheritalpha 0
+       clipchildren 0
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+       {
+        PanelWidgetClass Q52 {
+         visible 1
+         ignorepointer 1
+         color 0.1686 0.1725 0.1529 1
+         style rover_sim_colorable
+         userID 101
+         position 0 0
+         size 1 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 1
+        }
+        PanelWidgetClass Q53 {
+         visible 1
+         ignorepointer 1
+         color 0.1686 0.1725 0.1529 1
+         style rover_sim_colorable
+         userID 101
+         position 0 0.967742
+         size 1 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 1
+        }
+        PanelWidgetClass Q54 {
+         visible 1
+         ignorepointer 1
+         color 0.1686 0.1725 0.1529 1
+         style rover_sim_colorable
+         userID 201
+         position 0 0
+         size 1 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 1
+         vexactsize 0
+        }
+        PanelWidgetClass Q55 {
+         visible 1
+         ignorepointer 1
+         color 0.1686 0.1725 0.1529 1
+         style rover_sim_colorable
+         userID 201
+         position 0.98913 0
+         size 1 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 1
+         vexactsize 0
+        }
+       }
+      }
+      TextWidgetClass ChipK4Label {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       userID 13
+       color 0.5882 0.5569 0.4902 1
+       text "#STR_EFQ_k_stash"
+       font "EFD_Tasks/GUI/fonts/Bender-Bold.fnt"
+       "exact text" 1
+       "exact text size" 13
+       "text halign" center
+       "text valign" center
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+     }
+    }
+    TextWidgetClass BuildTag {
+     visible 1
+     ignorepointer 1
+     userID 12
+     color 0.4353 0.4157 0.3686 1
+     text ""
+     font "EFD_Tasks/GUI/fonts/Bender.fnt"
+     "exact text" 1
+     "exact text size" 12
+     "text halign" right
+     "text valign" center
+     position 0.775 0.975926
+     size 0.208333 0.014815
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+    }
+    ButtonWidgetClass BtnCollectAll {
+     visible 1
+     clipchildren 0
+     color 0 0 0 0
+     style Empty
+     position 0.15 0.931481
+     size 0.058854 0.038889
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+     {
+      PanelWidgetClass BtnCollectAllBg {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       color 0.1647 0.1412 0.0824 1
+       style rover_sim_colorable
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      ImageWidgetClass Q56 {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       color 0.051 0.0549 0.0471 1
+       image0 "EFD_QuestLook/GUI/textures/cut_tr.paa"
+       mode blend
+       "src alpha" 1
+       "clamp mode" clamp
+       "stretch mode" stretch_w_h
+       filter 1
+       position 0.929204 -0.02381
+       size 0.079646 0.214286
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      ImageWidgetClass Q57 {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       color 0.051 0.0549 0.0471 1
+       image0 "EFD_QuestLook/GUI/textures/cut_bl.paa"
+       mode blend
+       "src alpha" 1
+       "clamp mode" clamp
+       "stretch mode" stretch_w_h
+       filter 1
+       position -0.00885 0.809524
+       size 0.079646 0.214286
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      FrameWidgetClass BtnCollectAllEdge {
+       visible 1
+       ignorepointer 1
+       inheritalpha 0
+       clipchildren 0
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+       {
+        PanelWidgetClass Q58 {
+         visible 1
+         ignorepointer 1
+         color 0.7882 0.6588 0.3843 1
+         style rover_sim_colorable
+         userID 101
+         position 0 0
+         size 0.938053 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 1
+        }
+        PanelWidgetClass Q59 {
+         visible 1
+         ignorepointer 1
+         color 0.7882 0.6588 0.3843 1
+         style rover_sim_colorable
+         userID 101
+         position 0.061947 0.97619
+         size 0.938053 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 1
+        }
+        PanelWidgetClass Q60 {
+         visible 1
+         ignorepointer 1
+         color 0.7882 0.6588 0.3843 1
+         style rover_sim_colorable
+         userID 201
+         position 0 0
+         size 1 0.833333
+         hexactpos 0
+         vexactpos 0
+         hexactsize 1
+         vexactsize 0
+        }
+        PanelWidgetClass Q61 {
+         visible 1
+         ignorepointer 1
+         color 0.7882 0.6588 0.3843 1
+         style rover_sim_colorable
+         userID 201
+         position 0.99115 0.166667
+         size 1 0.833333
+         hexactpos 0
+         vexactpos 0
+         hexactsize 1
+         vexactsize 0
+        }
+        ImageWidgetClass Q62 {
+         visible 1
+         ignorepointer 1
+         color 0.7882 0.6588 0.3843 1
+         image0 "EFD_QuestLook/GUI/textures/cut_tr_line.paa"
+         mode blend
+         "src alpha" 1
+         "clamp mode" clamp
+         "stretch mode" stretch_w_h
+         filter 1
+         position 0.938053 0
+         size 0.061947 0.166667
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 0
+        }
+        ImageWidgetClass Q63 {
+         visible 1
+         ignorepointer 1
+         color 0.7882 0.6588 0.3843 1
+         image0 "EFD_QuestLook/GUI/textures/cut_bl_line.paa"
+         mode blend
+         "src alpha" 1
+         "clamp mode" clamp
+         "stretch mode" stretch_w_h
+         filter 1
+         position 0 0.833333
+         size 0.061947 0.166667
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 0
+        }
+       }
+      }
+      TextWidgetClass BtnCollectAllLabel {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       userID 13
+       color 0.9373 0.898 0.7882 1
+       text ""
+       font "EFD_Tasks/GUI/fonts/Bender-Bold.fnt"
+       "exact text" 1
+       "exact text size" 13
+       "text halign" center
+       "text valign" center
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+     }
+    }
+    ButtonWidgetClass BtnHandAll {
+     visible 1
+     clipchildren 0
+     color 0 0 0 0
+     style Empty
+     position 0.211979 0.931481
+     size 0.058333 0.038889
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+     {
+      PanelWidgetClass BtnHandAllBg {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       color 0.1647 0.1412 0.0824 1
+       style rover_sim_colorable
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      ImageWidgetClass Q64 {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       color 0.051 0.0549 0.0471 1
+       image0 "EFD_QuestLook/GUI/textures/cut_tr.paa"
+       mode blend
+       "src alpha" 1
+       "clamp mode" clamp
+       "stretch mode" stretch_w_h
+       filter 1
+       position 0.928571 -0.02381
+       size 0.080357 0.214286
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      ImageWidgetClass Q65 {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       color 0.051 0.0549 0.0471 1
+       image0 "EFD_QuestLook/GUI/textures/cut_bl.paa"
+       mode blend
+       "src alpha" 1
+       "clamp mode" clamp
+       "stretch mode" stretch_w_h
+       filter 1
+       position -0.008929 0.809524
+       size 0.080357 0.214286
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      FrameWidgetClass BtnHandAllEdge {
+       visible 1
+       ignorepointer 1
+       inheritalpha 0
+       clipchildren 0
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+       {
+        PanelWidgetClass Q66 {
+         visible 1
+         ignorepointer 1
+         color 0.7882 0.6588 0.3843 1
+         style rover_sim_colorable
+         userID 101
+         position 0 0
+         size 0.9375 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 1
+        }
+        PanelWidgetClass Q67 {
+         visible 1
+         ignorepointer 1
+         color 0.7882 0.6588 0.3843 1
+         style rover_sim_colorable
+         userID 101
+         position 0.0625 0.97619
+         size 0.9375 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 1
+        }
+        PanelWidgetClass Q68 {
+         visible 1
+         ignorepointer 1
+         color 0.7882 0.6588 0.3843 1
+         style rover_sim_colorable
+         userID 201
+         position 0 0
+         size 1 0.833333
+         hexactpos 0
+         vexactpos 0
+         hexactsize 1
+         vexactsize 0
+        }
+        PanelWidgetClass Q69 {
+         visible 1
+         ignorepointer 1
+         color 0.7882 0.6588 0.3843 1
+         style rover_sim_colorable
+         userID 201
+         position 0.991071 0.166667
+         size 1 0.833333
+         hexactpos 0
+         vexactpos 0
+         hexactsize 1
+         vexactsize 0
+        }
+        ImageWidgetClass Q70 {
+         visible 1
+         ignorepointer 1
+         color 0.7882 0.6588 0.3843 1
+         image0 "EFD_QuestLook/GUI/textures/cut_tr_line.paa"
+         mode blend
+         "src alpha" 1
+         "clamp mode" clamp
+         "stretch mode" stretch_w_h
+         filter 1
+         position 0.9375 0
+         size 0.0625 0.166667
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 0
+        }
+        ImageWidgetClass Q71 {
+         visible 1
+         ignorepointer 1
+         color 0.7882 0.6588 0.3843 1
+         image0 "EFD_QuestLook/GUI/textures/cut_bl_line.paa"
+         mode blend
+         "src alpha" 1
+         "clamp mode" clamp
+         "stretch mode" stretch_w_h
+         filter 1
+         position 0 0.833333
+         size 0.0625 0.166667
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 0
+        }
+       }
+      }
+      TextWidgetClass BtnHandAllLabel {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       userID 13
+       color 0.9373 0.898 0.7882 1
+       text ""
+       font "EFD_Tasks/GUI/fonts/Bender-Bold.fnt"
+       "exact text" 1
+       "exact text size" 13
+       "text halign" center
+       "text valign" center
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+     }
+    }
+    ButtonWidgetClass BtnAcceptAll {
+     visible 1
+     clipchildren 0
+     color 0 0 0 0
+     style Empty
+     position 0.273438 0.931481
+     size 0.058333 0.038889
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+     {
+      PanelWidgetClass BtnAcceptAllBg {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       color 0.1098 0.1137 0.102 1
+       style rover_sim_colorable
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      ImageWidgetClass Q72 {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       color 0.051 0.0549 0.0471 1
+       image0 "EFD_QuestLook/GUI/textures/cut_tr.paa"
+       mode blend
+       "src alpha" 1
+       "clamp mode" clamp
+       "stretch mode" stretch_w_h
+       filter 1
+       position 0.928571 -0.02381
+       size 0.080357 0.214286
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      ImageWidgetClass Q73 {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       color 0.051 0.0549 0.0471 1
+       image0 "EFD_QuestLook/GUI/textures/cut_bl.paa"
+       mode blend
+       "src alpha" 1
+       "clamp mode" clamp
+       "stretch mode" stretch_w_h
+       filter 1
+       position -0.008929 0.809524
+       size 0.080357 0.214286
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+      FrameWidgetClass BtnAcceptAllEdge {
+       visible 1
+       ignorepointer 1
+       inheritalpha 0
+       clipchildren 0
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+       {
+        PanelWidgetClass Q74 {
+         visible 1
+         ignorepointer 1
+         color 0.2314 0.2353 0.2078 1
+         style rover_sim_colorable
+         userID 101
+         position 0 0
+         size 0.9375 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 1
+        }
+        PanelWidgetClass Q75 {
+         visible 1
+         ignorepointer 1
+         color 0.2314 0.2353 0.2078 1
+         style rover_sim_colorable
+         userID 101
+         position 0.0625 0.97619
+         size 0.9375 1
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 1
+        }
+        PanelWidgetClass Q76 {
+         visible 1
+         ignorepointer 1
+         color 0.2314 0.2353 0.2078 1
+         style rover_sim_colorable
+         userID 201
+         position 0 0
+         size 1 0.833333
+         hexactpos 0
+         vexactpos 0
+         hexactsize 1
+         vexactsize 0
+        }
+        PanelWidgetClass Q77 {
+         visible 1
+         ignorepointer 1
+         color 0.2314 0.2353 0.2078 1
+         style rover_sim_colorable
+         userID 201
+         position 0.991071 0.166667
+         size 1 0.833333
+         hexactpos 0
+         vexactpos 0
+         hexactsize 1
+         vexactsize 0
+        }
+        ImageWidgetClass Q78 {
+         visible 1
+         ignorepointer 1
+         color 0.2314 0.2353 0.2078 1
+         image0 "EFD_QuestLook/GUI/textures/cut_tr_line.paa"
+         mode blend
+         "src alpha" 1
+         "clamp mode" clamp
+         "stretch mode" stretch_w_h
+         filter 1
+         position 0.9375 0
+         size 0.0625 0.166667
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 0
+        }
+        ImageWidgetClass Q79 {
+         visible 1
+         ignorepointer 1
+         color 0.2314 0.2353 0.2078 1
+         image0 "EFD_QuestLook/GUI/textures/cut_bl_line.paa"
+         mode blend
+         "src alpha" 1
+         "clamp mode" clamp
+         "stretch mode" stretch_w_h
+         filter 1
+         position 0 0.833333
+         size 0.0625 0.166667
+         hexactpos 0
+         vexactpos 0
+         hexactsize 0
+         vexactsize 0
+        }
+       }
+      }
+      TextWidgetClass BtnAcceptAllLabel {
+       visible 1
+       inheritalpha 0
+       ignorepointer 1
+       userID 13
+       color 0.8235 0.7961 0.7216 1
+       text ""
+       font "EFD_Tasks/GUI/fonts/Bender-Bold.fnt"
+       "exact text" 1
+       "exact text size" 13
+       "text halign" center
+       "text valign" center
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 0
+      }
+     }
+    }
+   }
+  }
+ }
+}

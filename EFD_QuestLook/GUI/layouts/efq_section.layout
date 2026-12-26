@@ -1,0 +1,62 @@
+FrameWidgetClass EfqSection {
+ visible 1
+ inheritalpha 0
+ clipchildren 0
+ position 0 0
+ size 1 52
+ hexactpos 0
+ vexactpos 0
+ hexactsize 0
+ vexactsize 1
+ {
+  TextWidgetClass SecName {
+   visible 1
+   ignorepointer 1
+   userID 17
+   color 0.7882 0.6588 0.3843 1
+   text ""
+   font "EFD_Tasks/GUI/fonts/Bender-Bold.fnt"
+   "exact text" 1
+   "exact text size" 17
+   "text halign" left
+   "text valign" center
+   position 0 0.423077
+   size 0.652778 0.423077
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+  }
+  TextWidgetClass SecInfo {
+   visible 1
+   ignorepointer 1
+   userID 15
+   color 0.5882 0.5569 0.4902 1
+   text ""
+   font "EFD_Tasks/GUI/fonts/Bender.fnt"
+   "exact text" 1
+   "exact text size" 15
+   "text halign" right
+   "text valign" center
+   position 0.652778 0.423077
+   size 0.347222 0.423077
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+  }
+  PanelWidgetClass SecLine {
+   visible 1
+   ignorepointer 1
+   color 0.1686 0.1725 0.1529 1
+   style rover_sim_colorable
+   userID 101
+   position 0 0.961538
+   size 1 1
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 1
+  }
+ }
+}

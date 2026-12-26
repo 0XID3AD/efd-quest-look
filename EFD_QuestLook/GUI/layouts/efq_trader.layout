@@ -1,0 +1,388 @@
+ButtonWidgetClass EfqTrader {
+ visible 1
+ inheritalpha 0
+ clipchildren 0
+ color 0 0 0 0
+ style Empty
+ position 0 0
+ size 1 66
+ hexactpos 0
+ vexactpos 0
+ hexactsize 0
+ vexactsize 1
+ {
+  PanelWidgetClass TrHover {
+   visible 0
+   inheritalpha 0
+   ignorepointer 1
+   color 0.0667 0.0706 0.0588 1
+   style rover_sim_colorable
+   position 0 0
+   size 1 0.984848
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+  }
+  ImageWidgetClass TrSel {
+   visible 0
+   inheritalpha 0
+   ignorepointer 1
+   color 0.1647 0.1412 0.0824 1
+   image0 "EFD_QuestLook/GUI/textures/fade.paa"
+   mode blend
+   "src alpha" 1
+   "clamp mode" clamp
+   "stretch mode" stretch_w_h
+   filter 1
+   position 0 0
+   size 1 0.984848
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+  }
+  PanelWidgetClass TrMark {
+   visible 0
+   inheritalpha 0
+   ignorepointer 1
+   color 0.7882 0.6588 0.3843 1
+   style rover_sim_colorable
+   userID 202
+   position 0 0
+   size 2 0.984848
+   hexactpos 0
+   vexactpos 0
+   hexactsize 1
+   vexactsize 0
+  }
+  PanelWidgetClass Q1 {
+   visible 1
+   inheritalpha 0
+   ignorepointer 1
+   color 0.1098 0.1137 0.102 1
+   style rover_sim_colorable
+   userID 101
+   position 0 0.984848
+   size 1 1
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 1
+  }
+  PanelWidgetClass Q2 {
+   visible 1
+   inheritalpha 0
+   ignorepointer 1
+   color 0.0314 0.0353 0.0314 1
+   style rover_sim_colorable
+   position 0.051724 0.181818
+   size 0.181034 0.636364
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+  }
+  ImageWidgetClass TrPortrait {
+   visible 0
+   inheritalpha 0
+   ignorepointer 1
+   color 0.5882 0.5569 0.4902 1
+   image0 "EFD_Tasks/GUI/icons/trader.paa"
+   mode blend
+   "src alpha" 1
+   "clamp mode" clamp
+   "stretch mode" stretch_w_h
+   filter 1
+   position 0.051724 0.181818
+   size 0.181034 0.636364
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+  }
+  TextWidgetClass TrMono {
+   visible 1
+   inheritalpha 0
+   ignorepointer 1
+   userID 16
+   color 0.7882 0.6588 0.3843 1
+   text ""
+   font "EFD_Tasks/GUI/fonts/Bender-Bold.fnt"
+   "exact text" 1
+   "exact text size" 16
+   "text halign" center
+   "text valign" center
+   position 0.051724 0.181818
+   size 0.181034 0.636364
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+  }
+  FrameWidgetClass TrBox {
+   visible 1
+   ignorepointer 1
+   inheritalpha 0
+   clipchildren 0
+   position 0.051724 0.181818
+   size 0.181034 0.636364
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+   {
+    FrameWidgetClass TrBoxEdge {
+     visible 1
+     ignorepointer 1
+     inheritalpha 0
+     clipchildren 0
+     position 0 0
+     size 1 1
+     hexactpos 0
+     vexactpos 0
+     hexactsize 0
+     vexactsize 0
+     {
+      PanelWidgetClass Q3 {
+       visible 1
+       ignorepointer 1
+       color 0.2314 0.2353 0.2078 1
+       style rover_sim_colorable
+       userID 101
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 1
+      }
+      PanelWidgetClass Q4 {
+       visible 1
+       ignorepointer 1
+       color 0.2314 0.2353 0.2078 1
+       style rover_sim_colorable
+       userID 101
+       position 0 0.97619
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 0
+       vexactsize 1
+      }
+      PanelWidgetClass Q5 {
+       visible 1
+       ignorepointer 1
+       color 0.2314 0.2353 0.2078 1
+       style rover_sim_colorable
+       userID 201
+       position 0 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 1
+       vexactsize 0
+      }
+      PanelWidgetClass Q6 {
+       visible 1
+       ignorepointer 1
+       color 0.2314 0.2353 0.2078 1
+       style rover_sim_colorable
+       userID 201
+       position 0.97619 0
+       size 1 1
+       hexactpos 0
+       vexactpos 0
+       hexactsize 1
+       vexactsize 0
+      }
+     }
+    }
+   }
+  }
+  PanelWidgetClass TrHandBg {
+   visible 0
+   inheritalpha 0
+   ignorepointer 1
+   color 0.7882 0.6588 0.3843 1
+   style rover_sim_colorable
+   position 0.172414 0.606061
+   size 0.073276 0.257576
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+  }
+  ImageWidgetClass TrHand {
+   visible 0
+   inheritalpha 0
+   ignorepointer 1
+   color 0.051 0.0549 0.0471 1
+   image0 "EFD_Tasks/GUI/icons/hand.paa"
+   mode blend
+   "src alpha" 1
+   "clamp mode" clamp
+   "stretch mode" stretch_w_h
+   filter 1
+   position 0.181034 0.636364
+   size 0.056034 0.19697
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+  }
+  TextWidgetClass TrName {
+   visible 1
+   inheritalpha 0
+   ignorepointer 1
+   userID 17
+   color 0.7176 0.6902 0.6157 1
+   text ""
+   font "EFD_Tasks/GUI/fonts/Bender-Bold.fnt"
+   "exact text" 1
+   "exact text size" 17
+   "text halign" left
+   "text valign" center
+   position 0.288793 0.151515
+   size 0.698276 0.363636
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+  }
+  TextWidgetClass TrSub {
+   visible 1
+   inheritalpha 0
+   ignorepointer 1
+   userID 14
+   color 0.5882 0.5569 0.4902 1
+   text ""
+   font "EFD_Tasks/GUI/fonts/Bender.fnt"
+   "exact text" 1
+   "exact text size" 14
+   "text halign" left
+   "text valign" center
+   position 0.288793 0.530303
+   size 0.327586 0.30303
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+  }
+  TextWidgetClass TrStand {
+   visible 1
+   inheritalpha 0
+   ignorepointer 1
+   userID 14
+   color 0.7176 0.6902 0.6157 1
+   text ""
+   font "EFD_Tasks/GUI/fonts/Bender.fnt"
+   "exact text" 1
+   "exact text size" 14
+   "text halign" left
+   "text valign" center
+   position 0.439655 0.530303
+   size 0.181034 0.30303
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+  }
+  PanelWidgetClass TrReadyBg {
+   visible 0
+   inheritalpha 0
+   ignorepointer 1
+   color 0.7882 0.6588 0.3843 1
+   style rover_sim_colorable
+   position 0.625 0.530303
+   size 0.107759 0.30303
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+  }
+  TextWidgetClass TrReady {
+   visible 0
+   inheritalpha 0
+   ignorepointer 1
+   userID 12
+   color 0.051 0.0549 0.0471 1
+   text ""
+   font "EFD_Tasks/GUI/fonts/Bender-Bold.fnt"
+   "exact text" 1
+   "exact text size" 12
+   "text halign" center
+   "text valign" center
+   position 0.625 0.530303
+   size 0.107759 0.30303
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+  }
+  PanelWidgetClass TrActiveBg {
+   visible 0
+   inheritalpha 0
+   ignorepointer 1
+   color 0.102 0.1255 0.0941 1
+   style rover_sim_colorable
+   position 0.75 0.530303
+   size 0.107759 0.30303
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+  }
+  TextWidgetClass TrActive {
+   visible 0
+   inheritalpha 0
+   ignorepointer 1
+   userID 12
+   color 0.7647 0.8275 0.6784 1
+   text ""
+   font "EFD_Tasks/GUI/fonts/Bender-Bold.fnt"
+   "exact text" 1
+   "exact text size" 12
+   "text halign" center
+   "text valign" center
+   position 0.75 0.530303
+   size 0.107759 0.30303
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+  }
+  PanelWidgetClass TrNewBg {
+   visible 0
+   inheritalpha 0
+   ignorepointer 1
+   color 0.0863 0.1098 0.1294 1
+   style rover_sim_colorable
+   position 0.875 0.530303
+   size 0.107759 0.30303
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+  }
+  TextWidgetClass TrNew {
+   visible 0
+   inheritalpha 0
+   ignorepointer 1
+   userID 12
+   color 0.6627 0.7608 0.8275 1
+   text ""
+   font "EFD_Tasks/GUI/fonts/Bender-Bold.fnt"
+   "exact text" 1
+   "exact text size" 12
+   "text halign" center
+   "text valign" center
+   position 0.875 0.530303
+   size 0.107759 0.30303
+   hexactpos 0
+   vexactpos 0
+   hexactsize 0
+   vexactsize 0
+  }
+ }
+}
