@@ -15,11 +15,14 @@ const int EFQ_ITEMS_MAX = 12;
 const int EFQ_DRAWS_MAX = 8;
 
 const int EFQ_PAGES_MAX = 24;
-const float EFQ_PAGE_QUICK = 0.1;
-const float EFQ_PAGE_CALM  = 0.6;
-const float EFQ_PAGE_LOST  = 1.0;
+const int EFQ_PAGES_LOST = 6;
+const float EFQ_PAGE_LOST  = 1.5;
 const float EFQ_PAGE_OLD   = 300;
 const float EFQ_PAGE_NEAR  = 2;
+
+const float EFQ_PACE_QUICK = 0.2;
+const float EFQ_PACE_CALM  = 0.6;
+const float EFQ_PACE_SLOW  = 1.2;
 
 const float EFQ_LIST_WIDE  = 0.996016;
 const float EFQ_LIST_HIGH  = 758;
@@ -118,8 +121,11 @@ class EFQ_Panel extends EFTK_TaskPanel
 	protected int m_PageAsked;
 	protected int m_PageSerial;
 	protected float m_PageAskedAt;
-	protected float m_PageGap = EFQ_PAGE_QUICK;
 	protected int m_PagesRead;
+	protected int m_PagesLost;
+	protected float m_Pace = EFQ_PACE_QUICK;
+	protected float m_AskedAt;
+	protected bool m_Refused;
 	protected bool m_ListOld;
 	protected bool m_ListPart;
 	protected int m_PiecesIn;
@@ -298,6 +304,8 @@ class EFQ_Panel extends EFTK_TaskPanel
 	{
 		float now = EFTK_ClientStore.Now();
 		if (!m_ListOld || !m_Shown || m_ListRetries >= 4 || now - m_LastListAsk < 2.0)
+			return;
+		if (!MaySend())
 			return;
 		m_ListRetries++;
 		m_LastListAsk = now;
@@ -2150,7 +2158,37 @@ class EFQ_Panel extends EFTK_TaskPanel
 
 	int Ask(int action, int taskId, int arg)
 	{
+		m_AskedAt = EFTK_ClientStore.Now();
 		return EFTK_ClientStore.Send(action, taskId, arg, m_Context, m_Route);
+	}
+
+	float Pace()
+	{
+		return m_Pace;
+	}
+
+	void SlowDown()
+	{
+		if (m_Pace < EFQ_PACE_CALM)
+			m_Pace = EFQ_PACE_CALM;
+		else
+			m_Pace = EFQ_PACE_SLOW;
+	}
+
+	bool MaySend()
+	{
+		float last = Math.Max(m_AskedAt, m_PendingAt);
+		last = Math.Max(last, m_LastListAsk);
+		last = Math.Max(last, m_LastDetailAsk);
+		return EFTK_ClientStore.Now() - last >= m_Pace;
+	}
+
+	bool IsBusy(notnull EFTK_ViewList list)
+	{
+		if (list.Tone == 3)
+			return true;
+		string key = EFQ_Ui.Low(list.MessageKey);
+		return key.IndexOf("busy") >= 0;
 	}
 
 	protected string ProgressOf(EFTK_ViewRow row)
@@ -2298,22 +2336,36 @@ class EFQ_Panel extends EFTK_TaskPanel
 	{
 	}
 
+	override protected void AskDetail(bool force)
+	{
+		if (m_Refused)
+			m_DetailAskQueued = true;
+		else
+			super.AskDetail(force);
+	}
+
 	protected void NextPage()
 	{
-		if (!m_Shown || m_Prefetch.Count() == 0 || m_PendingSerial > 0)
+		if (!m_Shown || m_PendingSerial > 0)
 			return;
 		if (m_HandAll && m_HandAll.IsRunning())
 			return;
 		float now = EFTK_ClientStore.Now();
-		float waited = now - m_PageAskedAt;
 		if (m_PageSerial > 0)
 		{
-			if (waited < EFQ_PAGE_LOST)
+			if (now - m_PageAskedAt < EFQ_PAGE_LOST)
 				return;
 			m_PageSerial = 0;
-			m_PageGap = EFQ_PAGE_CALM;
+			m_PagesLost++;
+			SlowDown();
+			if (m_PagesLost <= EFQ_PAGES_LOST && m_Prefetch.Find(m_PageAsked) < 0)
+				m_Prefetch.Insert(m_PageAsked);
 		}
-		if (waited < m_PageGap)
+		if (m_Prefetch.Count() == 0)
+			return;
+		if (m_SelectedId != 0 && m_DetailRetries < 4 && !DetailFresh())
+			return;
+		if (!MaySend())
 			return;
 		m_PageAsked = m_Prefetch[0];
 		m_PageAskedAt = now;
@@ -2325,10 +2377,7 @@ class EFQ_Panel extends EFTK_TaskPanel
 	{
 		m_PagesRead++;
 		if (m_PageSerial > 0 && detail.Serial == m_PageSerial)
-		{
 			m_PageSerial = 0;
-			m_PageGap = EFQ_PAGE_QUICK;
-		}
 		EFTK_ViewRow row = RowOf(detail.Id);
 		EFQ_Bag bag = Bag();
 		if (row && bag && s_Notes)
@@ -2379,12 +2428,17 @@ class EFQ_Panel extends EFTK_TaskPanel
 		m_ListPart = false;
 		m_List = list;
 		NoteRows();
+		bool refused = IsBusy(list);
+		m_Refused = refused;
 		super.ApplyList(list);
+		m_Refused = false;
 		if (m_PageSerial > 0 && list.Serial == m_PageSerial)
 		{
 			m_PageSerial = 0;
-			m_PageGap = EFQ_PAGE_CALM;
+			refused = true;
 		}
+		if (refused)
+			SlowDown();
 		QueuePages();
 		if (m_Items)
 			m_Items.Touch();

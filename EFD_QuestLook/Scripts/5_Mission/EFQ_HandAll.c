@@ -17,10 +17,7 @@ const float EFQ_HW_ITEM  = 68;
 const float EFQ_HW_PAY   = 88;
 const int   EFQ_HW_TILES = 12;
 
-const float EFQ_HA_PAUSE = 0.1;
-const float EFQ_HA_SLOW  = 0.35;
-const float EFQ_HA_BUSY  = 0.6;
-const float EFQ_HA_LOST  = 3.0;
+const float EFQ_HA_LOST = 3.0;
 
 class EFQ_Give
 {
@@ -203,7 +200,6 @@ class EFQ_HandAll
 	protected int m_Heard;
 	protected float m_SentAt;
 	protected float m_NextAt;
-	protected float m_Pause;
 	protected int m_Tries;
 	protected int m_Repeats;
 	protected bool m_Lost;
@@ -1613,8 +1609,7 @@ class EFQ_HandAll
 		m_Tries = 0;
 		m_Repeats = 0;
 		m_Lost = false;
-		m_NextAt = 0;
-		m_Pause = EFQ_HA_PAUSE;
+		m_NextAt = EFTK_ClientStore.Now();
 		m_Words = "";
 		EFTK_Sound.Click();
 		DrawAll();
@@ -1633,7 +1628,8 @@ class EFQ_HandAll
 	{
 		if (m_Serial > 0)
 		{
-			if (now - m_SentAt < EFQ_HA_LOST)
+			float silent = now - m_SentAt;
+			if (silent < EFQ_HA_LOST)
 				return;
 			if (m_Lost)
 			{
@@ -1642,11 +1638,15 @@ class EFQ_HandAll
 				Finish();
 				return;
 			}
+			if (!m_Owner.MaySend() && silent < EFQ_HA_LOST * 2)
+				return;
 			m_Lost = true;
 			Ask(EFTK_ACT_LIST, 0, 0, now);
 			return;
 		}
 		if (now < m_NextAt || m_Owner.IsWaiting())
+			return;
+		if (!m_Owner.MaySend() && now - m_NextAt < EFQ_HA_LOST)
 			return;
 		if (m_At >= m_Queue.Count())
 		{
@@ -1730,11 +1730,10 @@ class EFQ_HandAll
 		else
 			words = list.Message;
 		float now = EFTK_ClientStore.Now();
-		if (answer && (list.Tone == 3 || key.IndexOf("busy") >= 0))
+		if (answer && m_Owner.IsBusy(list))
 		{
 			m_Tries++;
-			m_Pause = EFQ_HA_SLOW;
-			m_NextAt = now + EFQ_HA_BUSY;
+			m_NextAt = now + m_Owner.Pace();
 			if (m_Stop)
 			{
 				Leave();
@@ -1749,13 +1748,13 @@ class EFQ_HandAll
 		if (!answer && m_Repeats == 0 && !m_Stop && IsUntouched())
 		{
 			m_Repeats = 1;
-			m_Pause = EFQ_HA_SLOW;
-			m_NextAt = now + EFQ_HA_BUSY;
+			m_Owner.SlowDown();
+			m_NextAt = now + EFQ_PACE_SLOW;
 			return;
 		}
 		m_Tries = 0;
 		m_Repeats = 0;
-		m_NextAt = now + m_Pause;
+		m_NextAt = now;
 		bool refused = answer && list.Tone >= 2;
 		if (m_At == m_WholeAt)
 			JudgeWhole(refused, answer, words);
